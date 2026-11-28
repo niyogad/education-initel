@@ -7,7 +7,8 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
   <!-- Gadus NIYONZIMA - ancien titre conserve : <title>Informatique</title> -->
-  <title>Informatique – Université INITELEMATIQUE</title>
+  <!-- Gadus NIYONZIMA - Lot H, ancien titre : Informatique -->
+  <title>Génie informatique et télécommunications – Université INITELEMATIQUE</title>
   <!-- Gadus NIYONZIMA - Ancienne ligne conservée : <meta content="" name="description"> -->
   <meta content="Université INITELEMATIQUE, Bujumbura : Institut Supérieur d'Ingénieurs et Cadres Techniciens en Génie Informatique, Télécommunications et Technologies Avancées." name="description">
   <meta content="" name="keywords">
@@ -44,6 +45,8 @@
   <link href="assets/css/charte-initelematique.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot H : mise en page des pages filieres -->
+  <link href="assets/css/filieres.css" rel="stylesheet">
 </head>
 
 <body>
@@ -63,7 +66,7 @@
           <li class="dropdown"><a href="programmes.html"><span>Programmes</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
                 <!-- Gadus NIYONZIMA - ancien texte conserve : <li class="dropdown-item"><a href="preparatoire.html"><span>Cycle Preparatoire</span><i class="bi bi-chevron-left"></i></a> -->
-                <li class="dropdown-item"><a href="preparatoire.html"><span>Cycle préparatoire</span><i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="preparatoire.html"><span>Cycle préparatoire</span><i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="preparatoire.html">Informatique de Gestion</a></li> -->
@@ -77,7 +80,7 @@
                     
                   </ul>
                 </li>
-                <li class="dropdown-item"><a href="baccalaureat.html"><span>Baccalauréat</span> <i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="baccalaureat.html"><span>Baccalauréat</span> <i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <li><a href="baccalaureat.html">Informatique de Gestion</a></li>
@@ -89,12 +92,13 @@
                   </ul>
                 </li>
                 <!-- Gadus NIYONZIMA - ancien texte conserve : <li class="dropdown-item"><a href="ingenieur.html"><span>Cycle Ingénieur</span> <i class="bi bi-chevron-left"></i></a> -->
-                <li class="dropdown-item"><a href="ingenieur.html"><span>Cycle ingénieur</span> <i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="ingenieur.html"><span>Cycle ingénieur</span> <i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Gestion</a></li> -->
-                    <li><a href="informatique.html">Informatique</a></li>
-                    <li><a href="telecom.html">Télécommunications</a></li>
+                    <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu : <li><a href="informatique.html">Informatique</a></li> -->
+                    <li><a href="informatique.html">Informatique et télécommunications</a></li>
+                    <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu (filiere fusionnee avec Informatique) : <li><a href="telecom.html">Télécommunications</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Télécommunication</a></li> -->
                     <li><a href="electronique.html">Électronique</a></li>
@@ -142,288 +146,188 @@
   </header><!-- End Header -->
 
   <main id="main">
-    <!-- ======= Breadcrumbs ======= -->
+    <!-- Gadus NIYONZIMA - Lot H : page refaite (presentation, secteurs, plan d'etudes par annee) avec les cours fournis par l'ecole. Version precedente : commit b3987e7 dans l'historique Git. -->
     <div class="breadcrumbs" data-aos="fade-in">
       <div class="container">
-        
-        <p><h3>Ingénieur en Informatique</h3></p>
-        <!-- Gadus NIYONZIMA - Lot C cycles : fil d ariane -->
-        <p><a href="programmes.html" style="color:#fff">Programmes</a> › <a href="ingenieur.html" style="color:#fff">Cycle ingénieur</a> › Informatique</p>
+        <h2>Génie informatique et télécommunications</h2>
+        <p><a href="programmes.html" style="color:#fff">Programmes</a> › <a href="ingenieur.html" style="color:#fff">Cycle ingénieur</a> › Informatique et télécommunications</p>
       </div>
-    </div><!-- End Breadcrumbs -->
-    <!-- 
-    <section id="about" class="about">
-        <div class="container" data-aos="fade-up">
-  
-          <div class="row">
-            <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
-              <img src="assets/img/about2.jpg" class="img-fluid" alt="">
-            </div>
+    </div>
 
-            <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-              <h2>La prépa intégrée à l'Initelematique</h2>
-              <p class="fst-italic">
-                  La prépa intégrée forme les étudiants à acquérir 
-                  l’ensemble des bases scientifiques et techniques nécessaires à 
-                  l’intégration du cycle ingénieur. Dès la première année, 
-                  l’Initelematique propose des enseignements plus concrets, en mode projet, 
-                  qui permet aux étudiants de développer de réelles compétences au 
-                  plus tôt dans leurs parcours.
-  
-                  <p>
-                      La prépa intégrée à l'Initelematique propose une formation généraliste alliant 
-                      connaissances scientifiques et solides compétences techniques nécessaires 
-                      à l’intégration du cycle ingénieur.
-                  </p>
-              </p>
-  
-              <p>
-                  <h2>Marche à suivre</h2>
-              </p>
-              <ul>
-                <li><i class="bi bi-check-circle"></i>Choisir un programme.</li>
-                <li><i class="bi bi-check-circle"></i>Planifier votre demande.</li>
-                <li><i class="bi bi-check-circle"></i>Déposer votre demande</li>
-                <li><i class="bi bi-check-circle"></i>Suivre votre demande</li>
-              </ul>
-              <p>
-  
-              </p>
-  
-            </div>
+    <section id="presentation" class="filiere-intro">
+      <div class="container" data-aos="fade-up">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <span class="filiere-etiquette">Cycle ingénieur · Ingénieur d'État</span>
+            <h3>Génie informatique et télécommunications</h3>
+            <p>La filière Génie informatique et télécommunications forme des ingénieurs capables de concevoir, développer et exploiter les systèmes numériques : logiciels, systèmes d'information, réseaux et services de communication.</p>
+            <p>La 3e année est commune à tous les étudiants de la filière : programmation, bases de données, systèmes d'exploitation et fondements des réseaux. À partir de la 4e année, chaque étudiant choisit l'une des deux spécialisations ci-dessous, qu'il suit jusqu'au projet de fin d'études.</p>
+            <h5>Secteurs d'activité</h5>
+            <p>Opérateurs de télécommunications et fournisseurs d'accès à Internet, banques et assurances, entreprises de services numériques, administration publique, organisations internationales et ONG, ou création de sa propre entreprise.</p>
+            <ul class="filiere-faits">
+              <li><i class="bi bi-calendar3"></i><span><strong>Durée</strong> 3 ans (3e, 4e et 5e année)</span></li>
+              <li><i class="bi bi-box-arrow-in-right"></i><span><strong>Accès</strong> après le <a href="preparatoire.html">cycle préparatoire</a></span></li>
+              <li><i class="bi bi-mortarboard"></i><span><strong>Diplôme</strong> Ingénieur d'État</span></li>
+            </ul>
           </div>
-  
+          <div class="col-lg-5">
+            <img src="assets/img/poto122.jpeg" class="img-fluid filiere-photo" alt="Étudiant ingénieur dans une salle de serveurs" loading="lazy">
+          </div>
         </div>
-      </section>-->
-    <section>
-      <div class="container">
-          <div class="section-title">
-              <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <h2> Formation de cycle long (Ingénieur d'etat)</h2> -->
-              <h2> Formation de cycle long (Ingénieur d'État)</h2>
-              
-          </div>
-          <p>
-            Un ingénieur logiciel est responsable de la conception, du développement et de 
-            l'actualisation de logiciels informatiques.
-            Concevoir puis mettre en place des logiciels de comptabilité, de gestion des stocks, 
-            de traitement des images, d'applications web... en suivant les demandes des entreprises 
-            ou des administrations, c'est le rôle de l'ingénieur logiciel.
-          </p>
-          
       </div>
-
-      
-      
     </section>
 
-    <section id="featured" class="featured">
-      
+    <section id="specialisations" class="filiere-specs">
+      <div class="container" data-aos="fade-up">
         <div class="section-title">
-            <h2>Programme d'Ingénieur en Informatique</h2>
-            <!-- Gadus NIYONZIMA - ancien texte conserve : <p>3 Année</p> -->
-            <p>3e année</p>
+          <h2>Spécialisations</h2>
+          <p>Deux parcours à partir de la 4e année</p>
         </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li></i>Anglais techniquee</li> -->
-                        <li>Anglais technique</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Mathématique</li> -->
-                        <li>Mathématiques</li>
-                        <li>Programmation C</li>
-                        <li>Développement Web et Multimédia</li>
-                        
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <li>Bases de données</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Fondement des réseaux</li> -->
-                        <li>Fondements des réseaux</li>
-                        <li>Technologie des réseaux</li>
-                        <li>SGBD</li>
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Systémes d'exploitation avancés</li> -->
-                        <li>Systèmes d'exploitation avancés</li>
-                        <li>Compilation</li>
-                        <li>Complexité des algorithmes et graphes</li>
-                        
-                      </ul>
-                </p>
-              </div>
+        <div class="row g-4">
+          <div class="col-md-6 d-flex">
+            <div class="filiere-spec w-100">
+              <i class="bi bi-laptop"></i>
+              <h4>Spécialisation Informatique</h4>
+              <p>Développement d'applications web et mobiles, systèmes d'information d'entreprise (ERP, CRM), bases de données, sécurité, cloud et données massives.</p>
             </div>
           </div>
-  
+          <div class="col-md-6 d-flex">
+            <div class="filiere-spec w-100">
+              <i class="bi bi-broadcast"></i>
+              <h4>Spécialisation Télécommunications</h4>
+              <p>Réseaux d'entreprise et d'opérateur, réseaux sans fil, protocoles, virtualisation et cloud, sécurité et audit des réseaux, avec préparation aux certifications Cisco CCNA.</p>
+            </div>
+          </div>
         </div>
-      </section><!-- End Featured Section -->
+      </div>
+    </section>
 
-    <section id="featured" class="featured">
-      
+    <section id="plan-etudes" class="filiere-plan">
+      <div class="container" data-aos="fade-up">
         <div class="section-title">
-            
-            <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <p>4 Année</p> -->
-            <p>4e année</p>
+          <h2>Plan d'études</h2>
+          <p>Les cours, année par année</p>
         </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li></i>Intelligence artificielle</li> -->
-                        <li>Intelligence artificielle</li>
-                        <li>Java EE</li>
-                        
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Développement .Net(C#)</li> -->
-                        <li>Développement .NET (C#)</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Développement mobile hybride(Angular)</li> -->
-                        <li>Développement mobile hybride (Angular)</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Développement mobile natif 1(Android)</li> -->
-                        <li>Développement mobile natif 1 (Android)</li>
-                        <li>Logiciels et télé-informatique</li>
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <li>Frameworks de développement Web</li>
-                        <li>Administration de bases de données</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Sstémes et Architectures avancées</li> -->
-                        <li>Systèmes et architectures avancés</li>
-                        <li>Techniques de communication</li>
-                        
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <li>Entrepreneuriat</li>
-                        <li>Développement personnel</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Anglais Technique</li> -->
-                        <li>Anglais technique</li>
-                        
-                      </ul>
-                </p>
-              </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="nav flex-column nav-pills" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active" id="plan-informatique-0-tab" data-bs-toggle="pill" data-bs-target="#plan-informatique-0" type="button" role="tab" aria-controls="plan-informatique-0" aria-selected="true">3e année · tronc commun</button>
+            <button class="nav-link" id="plan-informatique-1-tab" data-bs-toggle="pill" data-bs-target="#plan-informatique-1" type="button" role="tab" aria-controls="plan-informatique-1" aria-selected="false">4e année · Informatique</button>
+            <button class="nav-link" id="plan-informatique-2-tab" data-bs-toggle="pill" data-bs-target="#plan-informatique-2" type="button" role="tab" aria-controls="plan-informatique-2" aria-selected="false">4e année · Télécommunications</button>
+            <button class="nav-link" id="plan-informatique-3-tab" data-bs-toggle="pill" data-bs-target="#plan-informatique-3" type="button" role="tab" aria-controls="plan-informatique-3" aria-selected="false">5e année · Informatique</button>
+            <button class="nav-link" id="plan-informatique-4-tab" data-bs-toggle="pill" data-bs-target="#plan-informatique-4" type="button" role="tab" aria-controls="plan-informatique-4" aria-selected="false">5e année · Télécommunications</button>
             </div>
           </div>
-  
+          <div class="col-lg-8">
+            <div class="tab-content filiere-plan-contenu">
+            <div class="tab-pane fade show active" id="plan-informatique-0" role="tabpanel" aria-labelledby="plan-informatique-0-tab">
+              <h4>3e année · tronc commun</h4>
+              <ul class="plan-liste">
+                  <li>Anglais technique</li>
+                  <li>Mathématiques</li>
+                  <li>Programmation C</li>
+                  <li>Développement Web et multimédia</li>
+                  <li>Bases de données</li>
+                  <li>Fondements des réseaux</li>
+                  <li>Technologie des réseaux</li>
+                  <li>SGBD</li>
+                  <li>Systèmes d'exploitation avancés</li>
+                  <li>Compilation</li>
+                  <li>Complexité des algorithmes et graphes</li>
+                  <li>Génie logiciel</li>
+                  <li>Langage de modélisation objet (UML)</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-informatique-1" role="tabpanel" aria-labelledby="plan-informatique-1-tab">
+              <h4>4e année · Informatique</h4>
+              <ul class="plan-liste">
+                  <li>Intelligence artificielle</li>
+                  <li>Java EE</li>
+                  <li>Développement .NET (C#)</li>
+                  <li>Développement mobile hybride (Angular)</li>
+                  <li>Développement mobile natif 1 (Android)</li>
+                  <li>Logiciels et télé-informatique</li>
+                  <li>Frameworks de développement Web</li>
+                  <li>Administration de bases de données</li>
+                  <li>Systèmes et architectures avancés</li>
+                  <li>Techniques de communication</li>
+                  <li>Entrepreneuriat</li>
+                  <li>Développement personnel</li>
+                  <li>Anglais technique</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-informatique-2" role="tabpanel" aria-labelledby="plan-informatique-2-tab">
+              <h4>4e année · Télécommunications</h4>
+              <ul class="plan-liste">
+                  <li>Intelligence artificielle</li>
+                  <li>Java EE</li>
+                  <li>Développement .NET (C#)</li>
+                  <li>Développement mobile hybride (Angular)</li>
+                  <li>Programmation événementielle (Symfony)</li>
+                  <li>Administration des systèmes</li>
+                  <li>Virtualisation &amp; Cloud Computing</li>
+                  <li>Réseaux sans fil</li>
+                  <li>Préparation à la CCNA 1 et 2</li>
+                  <li>Ingénierie des protocoles</li>
+                  <li>Systèmes répartis</li>
+                  <li>Développement personnel</li>
+                  <li>Anglais technique</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-informatique-3" role="tabpanel" aria-labelledby="plan-informatique-3-tab">
+              <h4>5e année · Informatique</h4>
+              <ul class="plan-liste">
+                  <li>Interfaces utilisateurs avancées</li>
+                  <li>Développement .NET avancé (ASP.NET MVC)</li>
+                  <li>Développement mobile natif 2 (iOS)</li>
+                  <li>ERP &amp; CRM</li>
+                  <li>Sécurité des systèmes d'information</li>
+                  <li>SOA et Cloud</li>
+                  <li>Datawarehouse &amp; Business Intelligence</li>
+                  <li>Big Data</li>
+                  <li>Veille technologique</li>
+                  <li>Droit du travail et éthique de l'ingénieur</li>
+                  <li>Finance pour les ingénieurs</li>
+                  <li>Projets architecture, multimédia et audiovisuel</li>
+                  <li>Stage de perfectionnement</li>
+                  <li>Projet de fin d'études</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-informatique-4" role="tabpanel" aria-labelledby="plan-informatique-4-tab">
+              <h4>5e année · Télécommunications</h4>
+              <ul class="plan-liste">
+                  <li>Réseaux de nouvelle génération</li>
+                  <li>Réseaux et technologies d'accès</li>
+                  <li>Préparation à la CCNA 3 et 4</li>
+                  <li>Administration des services réseaux</li>
+                  <li>Sécurité et audit des réseaux</li>
+                  <li>Frameworks de programmation 2</li>
+                  <li>SOA et Cloud</li>
+                  <li>Datawarehouse &amp; Business Intelligence</li>
+                  <li>Big Data</li>
+                  <li>Veille technologique</li>
+                  <li>Droit du travail et éthique de l'ingénieur</li>
+                  <li>Finance pour les ingénieurs</li>
+                  <li>Projets architecture, multimédia et audiovisuel</li>
+                  <li>Stage de perfectionnement</li>
+                  <li>Projet de fin d'études</li>
+              </ul>
+            </div>
+            </div>
+          </div>
         </div>
-      </section><!-- End Featured Section -->
-    
+      </div>
+    </section>
 
-      <section id="featured" class="featured">
-          
-          <div class="section-title">
-              
-            <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <p>5 ANNÉE</p> -->
-            <p>5e année</p>
-          </div>
-          <div class="container">
-            <div class="row">
-              <div class="col-lg-4">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                  <h3></h3>
-                  <p>
-                      <ul>
-                        <li>Interfaces utilisateurs avancées</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Développement .Net avancé (ASP MVC)</li> -->
-                        <li>Développement .NET avancé (ASP.NET MVC)</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Développement mobile natif 2 (ios)</li> -->
-                        <li>Développement mobile natif 2 (iOS)</li>
-                        <li>ERP & CRM</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Sécurite des Systémes d'information</li> -->
-                        <li>Sécurité des systèmes d'information</li>
-
-                        </ul>
-                  </p>
-                </div>
-              </div>
-              <div class="col-lg-4 mt-4 mt-lg-0">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                  <h3></h3>
-                  <p>
-                      <ul>
-                          <li>SOA et Cloud</li>
-                          <li>Datawarehouse & Business Intelligence</li>
-                          <li>Big Data</li>
-                          <li>Veille technologique</li>
-                          
-                        </ul>
-                  </p>
-                </div>
-              </div>
-              <div class="col-lg-4 mt-4 mt-lg-0">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                  <h3></h3>
-                  <p>
-                      <ul>
-                          <li>Droit du travail et éthique de l'ingénieur</li>
-                          <li>Finance pour les ingénieurs</li>
-                          <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Projets Architecture, Multimédia et Audiovisuel.</li> -->
-                          <li>Projets architecture, multimédia et audiovisuel</li>
-                          <li>Stage de perfectionnement</li>
-                          <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Projet de fin d'etude</li> -->
-                          <li>Projet de fin d'études</li>
-                        </ul>
-                  </p>
-                </div>
-              </div>
-            </div>
-    
-          </div>
-        
-        </section><!-- End Featured Section -->
-
-
-        
-                
-      
-
+    <section class="filiere-cta">
+      <div class="container text-center" data-aos="fade-up">
+        <h3>Envie de rejoindre la filière Informatique et télécommunications ?</h3>
+        <p>Le service des admissions répond à toutes vos questions sur la filière, l'admission et l'inscription.</p>
+        <a href="inscription.html" class="filiere-btn">S'inscrire</a>
+        <a href="contact.html" class="filiere-btn outline">Nous contacter</a>
+        <a href="tel:+25779380018" class="filiere-btn outline"><i class="bi bi-telephone"></i> +257 79 380 018</a>
+      </div>
+    </section>
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->

@@ -44,6 +44,8 @@
   <link href="assets/css/charte-initelematique.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot H : mise en page des pages filieres -->
+  <link href="assets/css/filieres.css" rel="stylesheet">
 </head>
 
 <body>
@@ -63,7 +65,7 @@
           <li class="dropdown"><a href="programmes.html"><span>Programmes</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
                 <!-- Gadus NIYONZIMA - ancien texte conserve : <li class="dropdown-item"><a href="preparatoire.html"><span>Cycle Preparatoire</span><i class="bi bi-chevron-left"></i></a> -->
-                <li class="dropdown-item"><a href="preparatoire.html"><span>Cycle préparatoire</span><i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="preparatoire.html"><span>Cycle préparatoire</span><i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="preparatoire.html">Informatique de Gestion</a></li> -->
@@ -77,7 +79,7 @@
                     
                   </ul>
                 </li>
-                <li class="dropdown-item"><a href="baccalaureat.html"><span>Baccalauréat</span> <i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="baccalaureat.html"><span>Baccalauréat</span> <i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <li><a href="baccalaureat.html">Informatique de Gestion</a></li>
@@ -89,12 +91,13 @@
                   </ul>
                 </li>
                 <!-- Gadus NIYONZIMA - ancien texte conserve : <li class="dropdown-item"><a href="ingenieur.html"><span>Cycle Ingénieur</span> <i class="bi bi-chevron-left"></i></a> -->
-                <li class="dropdown-item"><a href="ingenieur.html"><span>Cycle ingénieur</span> <i class="bi bi-chevron-left"></i></a>
+                <li class="dropdown"><a href="ingenieur.html"><span>Cycle ingénieur</span> <i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Gestion</a></li> -->
-                    <li><a href="informatique.html">Informatique</a></li>
-                    <li><a href="telecom.html">Télécommunications</a></li>
+                    <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu : <li><a href="informatique.html">Informatique</a></li> -->
+                    <li><a href="informatique.html">Informatique et télécommunications</a></li>
+                    <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu (filiere fusionnee avec Informatique) : <li><a href="telecom.html">Télécommunications</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Télécommunication</a></li> -->
                     <li><a href="electronique.html">Électronique</a></li>
@@ -142,310 +145,129 @@
   </header><!-- End Header -->
 
   <main id="main">
-    <!-- ======= Breadcrumbs ======= -->
+    <!-- Gadus NIYONZIMA - Lot H : page refaite (presentation, secteurs, plan d'etudes par annee) avec les cours fournis par l'ecole. Version precedente : commit b3987e7 dans l'historique Git. -->
     <div class="breadcrumbs" data-aos="fade-in">
       <div class="container">
-        
-        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <p><h3>Ingénieur en Génie Civil</h3></p> -->
-        <p><h3>Ingénieur en Génie civil</h3></p>
-        <!-- Gadus NIYONZIMA - Lot C cycles : fil d ariane -->
+        <h2>Génie civil</h2>
         <p><a href="programmes.html" style="color:#fff">Programmes</a> › <a href="ingenieur.html" style="color:#fff">Cycle ingénieur</a> › Génie civil</p>
       </div>
-    </div><!-- End Breadcrumbs -->
-    <!-- 
-    <section id="about" class="about">
-        <div class="container" data-aos="fade-up">
-  
-          <div class="row">
-            <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
-              <img src="assets/img/about2.jpg" class="img-fluid" alt="">
-            </div>
+    </div>
 
-            <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-              <h2>La prépa intégrée à l'Initelematique</h2>
-              <p class="fst-italic">
-                  La prépa intégrée forme les étudiants à acquérir 
-                  l’ensemble des bases scientifiques et techniques nécessaires à 
-                  l’intégration du cycle ingénieur. Dès la première année, 
-                  l’Initelematique propose des enseignements plus concrets, en mode projet, 
-                  qui permet aux étudiants de développer de réelles compétences au 
-                  plus tôt dans leurs parcours.
-  
-                  <p>
-                      La prépa intégrée à l'Initelematique propose une formation généraliste alliant 
-                      connaissances scientifiques et solides compétences techniques nécessaires 
-                      à l’intégration du cycle ingénieur.
-                  </p>
-              </p>
-  
-              <p>
-                  <h2>Marche à suivre</h2>
-              </p>
-              <ul>
-                <li><i class="bi bi-check-circle"></i>Choisir un programme.</li>
-                <li><i class="bi bi-check-circle"></i>Planifier votre demande.</li>
-                <li><i class="bi bi-check-circle"></i>Déposer votre demande</li>
-                <li><i class="bi bi-check-circle"></i>Suivre votre demande</li>
-              </ul>
-              <p>
-  
-              </p>
-  
-            </div>
+    <section id="presentation" class="filiere-intro">
+      <div class="container" data-aos="fade-up">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <span class="filiere-etiquette">Cycle ingénieur · Ingénieur d'État</span>
+            <h3>Génie civil</h3>
+            <p>La filière Génie civil forme des ingénieurs capables de concevoir, calculer et conduire la réalisation d'ouvrages : bâtiments, routes, ponts, réseaux d'eau et d'assainissement, ouvrages hydrauliques.</p>
+            <p>La formation couvre la résistance des matériaux, le béton armé et précontraint, les constructions métalliques, la mécanique des sols, l'hydraulique, les routes et l'organisation des chantiers.</p>
+            <h5>Secteurs d'activité</h5>
+            <p>Entreprises du bâtiment et des travaux publics, bureaux d'études et de contrôle, administration publique et collectivités, aménagement du territoire, projets d'infrastructures.</p>
+            <ul class="filiere-faits">
+              <li><i class="bi bi-calendar3"></i><span><strong>Durée</strong> 3 ans (3e, 4e et 5e année)</span></li>
+              <li><i class="bi bi-box-arrow-in-right"></i><span><strong>Accès</strong> après le <a href="preparatoire.html">cycle préparatoire</a></span></li>
+              <li><i class="bi bi-mortarboard"></i><span><strong>Diplôme</strong> Ingénieur d'État</span></li>
+            </ul>
           </div>
-  
+          <div class="col-lg-5">
+            <img src="assets/img/about22.jpg" class="img-fluid filiere-photo" alt="Étudiants de l&#x27;INITELEMATIQUE devant l&#x27;institut" loading="lazy">
+          </div>
         </div>
-      </section>-->
-    <section>
-      <div class="container">
-          <div class="section-title">
-              <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <h2> Formation de cycle long (Ingénieur d'etat)</h2> -->
-              <h2> Formation de cycle long (Ingénieur d'État)</h2>
-              
-          </div>
-          <p>
-            L’ingénieur en génie civil travaille essentiellement dans les entreprises et les services dédiés 
-            à la construction, au bâtiment et aux travaux publics, dans toutes les sociétés susceptibles de 
-            jouer un rôle dans l’aménagement des territoires, à savoir, dans des entreprises de travaux publics 
-            (constructeurs et aménageurs), des entreprises du bâtiment, et pour le secteur public (notamment les 
-            collectivités territoriales). Il intervient dans la construction de tout type d’infrastructures.
-          </p>
-          
       </div>
-
-      
-      
     </section>
-    
 
-
-    <section id="featured" class="featured">
-      
-      <div class="section-title">
-          <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <h2>Programme d'Ingénieur en Génie Civil</h2> -->
-          <h2>Programme d'Ingénieur en Génie civil</h2>
-          <!-- Gadus NIYONZIMA - ancien texte conserve : <p>3 ANNÉE</p> -->
-          <p>3e année</p>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-4">
-            <div class="icon-box">
-              <i class="bi bi-card-checklist"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>AEP Assainissement VRD</li> -->
-                      <li>AEP, assainissement et VRD</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Construction métalliques</li> -->
-                      <li>Constructions métalliques</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Thermo technique</li> -->
-                      <li>Thermotechnique</li>
-                      <li>Elasticité</li>
-                      <li>Dynamique des structures</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Structure de Beton armé</li> -->
-                      <li>Structures en béton armé</li>
-                      
-                      
-                    </ul>
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 mt-4 mt-lg-0">
-            <div class="icon-box">
-              <i class="bi bi-bar-chart"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                      <li>Mécanique des sols</li>
-                      <li>Aménagement hydraulique</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Construction métalliques 2</li> -->
-                      <li>Constructions métalliques 2</li>
-                      <li>Ponts</li>
-                      <li>Routes</li>
-                      <li>Béton 2</li>
-                      
-                    </ul>
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 mt-4 mt-lg-0">
-            <div class="icon-box">
-              <i class="bi bi-binoculars"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                    <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Batiment conception et description</li> -->
-                    <li>Bâtiment : conception et description</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Topographie gnérale</li> -->
-                      <li>Topographie générale</li>
-                      <li>Architecture civile et industrielle</li>
-                      <li>Gestion des entreprises</li>
-                      <!-- Gadus NIYONZIMA - Lot G, doublon retire (3e annee) : <li>Aménagement hydraulique</li> -->
-                    </ul>
-              </p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Featured Section -->
-
-
-  <section id="featured" class="featured">
-
-      <div class="section-title">
-          
-          <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <p>4 ANNÉE</p> -->
-          <p>4e année</p>
-      </div>
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-4">
-            <div class="icon-box">
-              <i class="bi bi-card-checklist"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                      <li>Hydraulique</li>
-                      <li>Ouvrages en béton armé</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Legislation des travaux</li> -->
-                      <li>Législation des travaux</li>
-                      <li>Organisation et mécanisation</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Procédeés généraux de construction</li> -->
-                      <li>Procédés généraux de construction</li>
-                      <li>Mécanique des matériaux</li>
-                      <li>Notions  sur les regles parasismiques</li>
-                    </ul>
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 mt-4 mt-lg-0">
-            <div class="icon-box">
-              <i class="bi bi-bar-chart"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Topologies générale</li> -->
-                      <li>Topologie générale</li>
-                      <li>Aménagement hydraulique</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Construction métalliques 2</li> -->
-                      <li>Constructions métalliques 2</li>
-                      <li>Structures</li>
-                      <li>Architecture civile </li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Géologie appliquée au G.C</li> -->
-                      <li>Géologie appliquée au génie civil</li>
-                      
-                    </ul>
-              </p>
-            </div>
-          </div>
-          <div class="col-lg-4 mt-4 mt-lg-0">
-            <div class="icon-box">
-              <i class="bi bi-binoculars"></i>
-              <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-              <h3></h3>
-              <p>
-                  <ul>
-                      <li>Mathématiques</li>
-                      <li>Dessin</li>
-                      <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>R.D.M</li> -->
-                      <li>Résistance des matériaux (RDM)</li>
-                      <li>Charpente métallique</li>
-                      <li>Dessin de construction et de technologie</li>
-                    </ul>
-              </p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Featured Section -->
-  
-
-    <section id="featured" class="featured">
-        
+    <section id="plan-etudes" class="filiere-plan">
+      <div class="container" data-aos="fade-up">
         <div class="section-title">
-            
-          <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <p>5 ANNÉE</p> -->
-          <p>5e année</p>
+          <h2>Plan d'études</h2>
+          <p>Les cours, année par année</p>
         </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <li>Organisation des chantiers</li>
-                        <li>Béton précontraint</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Procédes généraux de construction</li> -->
-                        <li>Procédés généraux de construction</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Urbanisme et trafic urban</li> -->
-                        <li>Urbanisme et trafic urbain</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Construction métallique</li> -->
-                        <!-- Gadus NIYONZIMA - Lot G, ancien texte conserve : <li>Constructions métalliques</li> -->
-                        <li>Construction métallique</li>
-                        
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-bar-chart"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Structure en béton armé</li> -->
-                        <li>Structures en béton armé</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>route 2</li> -->
-                        <li>Routes 2</li>
-                        <li>Ouvrages souterrains</li>
-                        <li>Chemin de fer</li>
-                        
-                        
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-binoculars"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href=""></a></h3> -->
-                <h3></h3>
-                <p>
-                    <ul>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Introduction à la M.E.F</li> -->
-                        <li>Introduction à la méthode des éléments finis (MEF)</li>
-                        <!-- Gadus NIYONZIMA - Lot F, ancien texte conserve : <li>Equipement batiment</li> -->
-                        <li>Équipement du bâtiment</li>
-                        <li>Aérodromes</li>
-                      </ul>
-                </p>
-              </div>
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="nav flex-column nav-pills" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active" id="plan-civil-0-tab" data-bs-toggle="pill" data-bs-target="#plan-civil-0" type="button" role="tab" aria-controls="plan-civil-0" aria-selected="true">3e année</button>
+            <button class="nav-link" id="plan-civil-1-tab" data-bs-toggle="pill" data-bs-target="#plan-civil-1" type="button" role="tab" aria-controls="plan-civil-1" aria-selected="false">4e année</button>
+            <button class="nav-link" id="plan-civil-2-tab" data-bs-toggle="pill" data-bs-target="#plan-civil-2" type="button" role="tab" aria-controls="plan-civil-2" aria-selected="false">5e année</button>
             </div>
           </div>
-  
+          <div class="col-lg-8">
+            <div class="tab-content filiere-plan-contenu">
+            <div class="tab-pane fade show active" id="plan-civil-0" role="tabpanel" aria-labelledby="plan-civil-0-tab">
+              <h4>3e année</h4>
+              <ul class="plan-liste">
+                  <li>AEP, assainissement et VRD</li>
+                  <li>Constructions métalliques</li>
+                  <li>Thermotechnique</li>
+                  <li>Élasticité</li>
+                  <li>Dynamique des structures</li>
+                  <li>Structures en béton armé</li>
+                  <li>Mécanique des sols</li>
+                  <li>Aménagement hydraulique</li>
+                  <li>Constructions métalliques 2</li>
+                  <li>Ponts</li>
+                  <li>Routes</li>
+                  <li>Béton 2</li>
+                  <li>Bâtiment : conception et description</li>
+                  <li>Topographie générale</li>
+                  <li>Architecture civile et industrielle</li>
+                  <li>Gestion des entreprises</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-civil-1" role="tabpanel" aria-labelledby="plan-civil-1-tab">
+              <h4>4e année</h4>
+              <ul class="plan-liste">
+                  <li>Hydraulique</li>
+                  <li>Ouvrages en béton armé</li>
+                  <li>Législation des travaux</li>
+                  <li>Organisation et mécanisation</li>
+                  <li>Procédés généraux de construction</li>
+                  <li>Mécanique des matériaux</li>
+                  <li>Notions sur les règles parasismiques</li>
+                  <li>Topologie générale</li>
+                  <li>Aménagement hydraulique</li>
+                  <li>Constructions métalliques 2</li>
+                  <li>Structures</li>
+                  <li>Architecture civile</li>
+                  <li>Géologie appliquée au génie civil</li>
+                  <li>Mathématiques</li>
+                  <li>Dessin</li>
+                  <li>Résistance des matériaux (RDM)</li>
+                  <li>Charpente métallique</li>
+                  <li>Dessin de construction et de technologie</li>
+              </ul>
+            </div>
+            <div class="tab-pane fade" id="plan-civil-2" role="tabpanel" aria-labelledby="plan-civil-2-tab">
+              <h4>5e année</h4>
+              <ul class="plan-liste">
+                  <li>Organisation des chantiers</li>
+                  <li>Béton précontraint</li>
+                  <li>Procédés généraux de construction</li>
+                  <li>Urbanisme et trafic urbain</li>
+                  <li>Construction métallique</li>
+                  <li>Structures en béton armé</li>
+                  <li>Routes 2</li>
+                  <li>Ouvrages souterrains</li>
+                  <li>Chemin de fer</li>
+                  <li>Introduction à la méthode des éléments finis (MEF)</li>
+                  <li>Équipement du bâtiment</li>
+                  <li>Aérodromes</li>
+              </ul>
+            </div>
+            </div>
+          </div>
         </div>
-      
-      </section><!-- End Featured Section -->
+      </div>
+    </section>
 
-
-            
-
-
-                
-      
-
+    <section class="filiere-cta">
+      <div class="container text-center" data-aos="fade-up">
+        <h3>Envie de rejoindre la filière Génie civil ?</h3>
+        <p>Le service des admissions répond à toutes vos questions sur la filière, l'admission et l'inscription.</p>
+        <a href="inscription.html" class="filiere-btn">S'inscrire</a>
+        <a href="contact.html" class="filiere-btn outline">Nous contacter</a>
+        <a href="tel:+25779380018" class="filiere-btn outline"><i class="bi bi-telephone"></i> +257 79 380 018</a>
+      </div>
+    </section>
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
