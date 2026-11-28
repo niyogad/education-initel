@@ -39,3 +39,13 @@
 .filiere-btn.outline { background: transparent; color: #fff; border: 2px solid #fff; }
 .filiere-btn.outline:hover { background: rgba(255, 255, 255, .15); color: #fff; }
 .filiere-intro h3, .filiere-intro h5, .filiere-spec h4, .filiere-plan-contenu h4, .filiere-cta h3 { font-family: "Poppins", sans-serif; }
+
+/* Gadus NIYONZIMA - Lot I : plan d'etudes par semestre et groupes de cours (page Baccalaureat) */
+.plan-semestre { font-weight: 700; color: var(--initel-bleu, #2a6ad0); text-transform: uppercase; font-size: 13px; letter-spacing: .6px; margin-bottom: 10px; }
+.plan-groupe { border-left: 3px solid var(--initel-bleu-pale, #d3e3fd); padding: 2px 0 2px 14px; margin-bottom: 18px; }
+.plan-groupe h6 { font-family: "Poppins", sans-serif; font-weight: 700; color: var(--initel-nuit, #142a5b); margin-bottom: 6px; }
+.plan-groupe h6 span { font-weight: 600; font-size: 12px; color: var(--initel-bleu, #2a6ad0); background: var(--initel-fond-clair, #e8eef8); border-radius: 50px; padding: 2px 10px; margin-left: 6px; }
+.plan-liste.plan-liste-1 { columns: 1; }
+.plan-info { background: var(--initel-fond-clair, #e8eef8); border-radius: 10px; padding: 18px 20px; margin: 0; }
+.plan-info i { color: var(--initel-bleu, #2a6ad0); margin-right: 6px; }
+#gestion, #telecom, #tic, #specialisations, #parcours, #plan-etudes { scroll-margin-top: 100px; }

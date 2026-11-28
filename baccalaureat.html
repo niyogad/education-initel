@@ -44,6 +44,8 @@
   <link href="assets/css/charte-initelematique.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot I : meme mise en page que les filieres -->
+  <link href="assets/css/filieres.css" rel="stylesheet">
 </head>
 
 <body>
@@ -80,11 +82,14 @@
                 <li class="dropdown"><a href="baccalaureat.html"><span>Baccalauréat</span> <i class="bi bi-chevron-left"></i></a>
                   <ul>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
-                    <li><a href="baccalaureat.html">Informatique de Gestion</a></li>
+                    <!-- Gadus NIYONZIMA - Lot I, ancien lien du menu : <li><a href="baccalaureat.html">Informatique de Gestion</a></li> -->
+                    <li><a href="baccalaureat.html#gestion">Informatique de gestion</a></li>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
-                    <li><a href="baccalaureat.html">Informatique de Télécommunication</a></li>
+                    <!-- Gadus NIYONZIMA - Lot I, ancien lien du menu : <li><a href="baccalaureat.html">Informatique de Télécommunication</a></li> -->
+                    <li><a href="baccalaureat.html#telecom">Informatique de télécommunication</a></li>
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Technologie de l'Information et de Communication</a></li> -->
-                    <li><a href="baccalaureat.html">Technologie de l'Information et de Communication</a></li>
+                    <!-- Gadus NIYONZIMA - Lot I, ancien lien du menu : <li><a href="baccalaureat.html">Technologie de l'Information et de Communication</a></li> -->
+                    <li><a href="baccalaureat.html#tic">Technologie de l'information et de la communication</a></li>
                     
                   </ul>
                 </li>
@@ -143,311 +148,218 @@
   </header><!-- End Header -->
 
   <main id="main">
-    <!-- ======= Breadcrumbs ======= -->
+    <!-- Gadus NIYONZIMA - Lot I : page refaite (presentation, parcours, plan d'etudes par annee) avec les cours fournis par l'ecole. Version precedente : commit adb8084 dans l'historique Git. -->
     <div class="breadcrumbs" data-aos="fade-in">
       <div class="container">
-        
-        <p><h3>Cycle préparatoire – Ingénieur généraliste</h3></p>
+        <h2>Baccalauréat</h2>
+        <p><a href="programmes.html" style="color:#fff">Programmes</a> › Baccalauréat</p>
       </div>
-    </div><!-- End Breadcrumbs -->
-    <!-- 
-    <section id="about" class="about">
-        <div class="container" data-aos="fade-up">
-  
-          <div class="row">
-            <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
-              <img src="assets/img/about2.jpg" class="img-fluid" alt="">
-            </div>
+    </div>
 
-            <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-              <h2>La prépa intégrée à l'Initelematique</h2>
-              <p class="fst-italic">
-                  La prépa intégrée forme les étudiants à acquérir 
-                  l’ensemble des bases scientifiques et techniques nécessaires à 
-                  l’intégration du cycle ingénieur. Dès la première année, 
-                  l’Initelematique propose des enseignements plus concrets, en mode projet, 
-                  qui permet aux étudiants de développer de réelles compétences au 
-                  plus tôt dans leurs parcours.
-  
-                  <p>
-                      La prépa intégrée à l'Initelematique propose une formation généraliste alliant 
-                      connaissances scientifiques et solides compétences techniques nécessaires 
-                      à l’intégration du cycle ingénieur.
-                  </p>
-              </p>
-  
-              <p>
-                  <h2>Marche à suivre</h2>
-              </p>
-              <ul>
-                <li><i class="bi bi-check-circle"></i>Choisir un programme.</li>
-                <li><i class="bi bi-check-circle"></i>Planifier votre demande.</li>
-                <li><i class="bi bi-check-circle"></i>Déposer votre demande</li>
-                <li><i class="bi bi-check-circle"></i>Suivre votre demande</li>
-              </ul>
-              <p>
-  
-              </p>
-  
-            </div>
+    <section id="presentation" class="filiere-intro">
+      <div class="container" data-aos="fade-up">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-7">
+            <span class="filiere-etiquette">Baccalauréat · 3 ans</span>
+            <h3>Le Baccalauréat à l'INITELEMATIQUE</h3>
+            <p>Le Baccalauréat donne une solide formation sur les fondements des sciences informatiques, qui permet de s'adapter aux évolutions constantes des technologies. Il apporte aussi les compétences nécessaires pour évaluer les systèmes d'information et donner un avis professionnel pertinent.</p>
+            <p>La formation est très pratique, avec des projets chaque année, et prépare directement au marché du travail. Trois parcours sont proposés.</p>
+            <ul class="filiere-faits">
+              <li><i class="bi bi-calendar3"></i><span><strong>Durée</strong> 3 ans</span></li>
+              <li><i class="bi bi-box-arrow-in-right"></i><span><strong>Accès</strong> après le Diplôme d'État (fin du secondaire)</span></li>
+              <li><i class="bi bi-mortarboard"></i><span><strong>Diplôme</strong> Baccalauréat</span></li>
+            </ul>
           </div>
-  
+          <div class="col-lg-5">
+            <img src="assets/img/poto2.jpeg" class="img-fluid filiere-photo" alt="Étudiants en salle informatique" loading="lazy">
+          </div>
         </div>
-      </section>-->
-    <section>
-      <div class="container">
-          <div class="section-title">
-              <h2> Cycle préparatoire à l'Initelematique</h2>
-              
-          </div>
-          <p>
-            Le baccalauréat en informatique vous donnera une solide formation sur les fondements des sciences 
-            informatiques qui vous permettra de vous adapter aux changements constants des technologies.
-            Vous aurez aussi les compétences nécessaires pour évaluer les systèmes d'information et donner 
-            un avis professionnel pertinent. Vous recevrez, de plus, une formation pratique qui vous préparera 
-            au marché du travail.
-          </p>
-          
       </div>
-
-      
-      
     </section>
 
-    <section id="featured" class="featured">
-      
+    <section id="parcours" class="filiere-specs">
+      <div class="container" data-aos="fade-up">
         <div class="section-title">
-            <h2>Répartition des enseignements- 1ere Année</h2>
-            <p>SEMESTRE I</p>
+          <h2>Parcours</h2>
+          <p>Trois parcours au choix</p>
         </div>
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-4">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Discipline d'Appuis : 10 Crédits</a></h3> -->
-                <h3>Discipline d'Appuis : 10 Crédits</h3>
-                <p>
-                    <ul>
-                        <li></i>Anglais.</li>
-                        <li>Education à la Citoyenneté.</li>
-                        <li>Patriotique.</li>
-                        <li>Dessin.</li>
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Mathématiques : 10 Crédits</a></h3> -->
-                <h3>Mathématiques : 10 Crédits</h3>
-                <p>
-                    <ul>
-                        <li>Analyse I.</li>
-                        <li>Algebre Liéaire.</li>
-                        <li>Trigonométrie.</li>
-                        
-                      </ul>
-                </p>
-              </div>
-            </div>
-            <div class="col-lg-4 mt-4 mt-lg-0">
-              <div class="icon-box">
-                <i class="bi bi-card-checklist"></i>
-                <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Sciences Physiques I</a></h3> -->
-                <h3>Sciences Physiques I</h3>
-                <p>
-                    <ul>
-                        <li>Electricité Générale I.</li>
-                        <li>Electronique Générale I.</li>
-                        <li>Circuit Logique et Calculateur I.</li>
-                        
-                      </ul>
-                </p>
-              </div>
+        <div class="row g-4">
+          <div class="col-lg-4 d-flex" id="gestion">
+            <div class="filiere-spec w-100">
+              <i class="bi bi-bar-chart-line"></i>
+              <h4>Informatique de gestion</h4>
+              <p>Logiciels de gestion d'entreprise (comptabilité, facturation, stocks, ressources humaines), bases de données et systèmes d'information.</p>
             </div>
           </div>
-  
+          <div class="col-lg-4 d-flex" id="telecom">
+            <div class="filiere-spec w-100">
+              <i class="bi bi-broadcast"></i>
+              <h4>Informatique de télécommunication</h4>
+              <p>Réseaux informatiques, transmission de données et services de télécommunication, de l'installation à l'administration.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 d-flex" id="tic">
+            <div class="filiere-spec w-100">
+              <i class="bi bi-pc-display"></i>
+              <h4>Technologie de l'information et de la communication</h4>
+              <p>Outils numériques, web et multimédia, gestion du parc informatique et accompagnement des utilisateurs.</p>
+            </div>
+          </div>
         </div>
-      </section><!-- End Featured Section -->
-    
+      </div>
+    </section>
 
-      <section id="featured" class="featured">
-          
-          <div class="section-title">
-              
-            <p>SEMESTRE II</p>
+    <section id="plan-etudes" class="filiere-plan">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2>Plan d'études</h2>
+          <p>Les cours, année par année</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-3">
+            <div class="nav flex-column nav-pills" role="tablist" aria-orientation="vertical">
+            <button class="nav-link active" id="plan-bac-0-tab" data-bs-toggle="pill" data-bs-target="#plan-bac-0" type="button" role="tab" aria-controls="plan-bac-0" aria-selected="true">1re année</button>
+            <button class="nav-link" id="plan-bac-1-tab" data-bs-toggle="pill" data-bs-target="#plan-bac-1" type="button" role="tab" aria-controls="plan-bac-1" aria-selected="false">2e année</button>
+            <button class="nav-link" id="plan-bac-2-tab" data-bs-toggle="pill" data-bs-target="#plan-bac-2" type="button" role="tab" aria-controls="plan-bac-2" aria-selected="false">3e année</button>
+            </div>
           </div>
-          <div class="container">
-            <div class="row">
-              <div class="col-lg-4">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Sciences Physiques II : 8 Crédits</a></h3> -->
-                  <h3>Sciences Physiques II : 8 Crédits</h3>
-                  <p>
-                      <ul>
-                          <li>Electricité Générale II.</li>
-                        <li>Electronique Générale II.</li>
-                        <li>Circuit Logique et Calculateur II.</li>
-                        </ul>
-                  </p>
+          <div class="col-lg-9">
+            <div class="tab-content filiere-plan-contenu">
+            <div class="tab-pane fade show active" id="plan-bac-0" role="tabpanel" aria-labelledby="plan-bac-0-tab">
+              <h4>1re année</h4>
+                <div class="row g-4">
+                <div class="col-md-6">
+                  <p class="plan-semestre">Semestre I</p>
+                  <div class="plan-groupe">
+                    <h6>Disciplines d'appui <span>10 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Anglais</li>
+                      <li>Éducation à la citoyenneté</li>
+                      <li>Patriotique</li>
+                      <li>Dessin</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Mathématiques <span>10 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Analyse I</li>
+                      <li>Algèbre linéaire</li>
+                      <li>Trigonométrie</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Sciences physiques I</h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Électricité générale I</li>
+                      <li>Électronique générale I</li>
+                      <li>Circuit logique et calculateur I</li>
+                    </ul>
+                  </div>
                 </div>
-              </div>
-              <div class="col-lg-4 mt-4 mt-lg-0">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Sciences Informatique : 6 Crédits</a></h3> -->
-                  <h3>Sciences Informatique : 6 Crédits</h3>
-                  <p>
-                      <ul>
-                          <li>Architecture et Fonctionnement des ordinateurs.</li>
-                          <li>Programmation Algorithmique.</li>
-                          
-                          
-                        </ul>
-                  </p>
+                <div class="col-md-6">
+                  <p class="plan-semestre">Semestre II</p>
+                  <div class="plan-groupe">
+                    <h6>Sciences physiques II <span>8 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Électricité générale II</li>
+                      <li>Électronique générale II</li>
+                      <li>Circuit logique et calculateur II</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Sciences informatiques <span>6 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Architecture et fonctionnement des ordinateurs</li>
+                      <li>Programmation algorithmique</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Projets <span>9 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Programmation</li>
+                      <li>Projets électronique et systèmes</li>
+                      <li>Projets architecture, multimédia et audiovisuel</li>
+                    </ul>
+                  </div>
                 </div>
-              </div>
-              <div class="col-lg-4 mt-4 mt-lg-0">
-                <div class="icon-box">
-                  <i class="bi bi-card-checklist"></i>
-                  <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Projets : 9 Crédits</a></h3> -->
-                  <h3>Projets : 9 Crédits</h3>
-                  <p>
-                      <ul>
-                          <li>Programmation</li>
-                          <li>Projets Electronique et Systeme</li>
-                          <li>Projets Architecture, Multimédia et Audiovisuel.</li>
-                          
-                        </ul>
-                  </p>
                 </div>
-              </div>
             </div>
-    
+            <div class="tab-pane fade" id="plan-bac-1" role="tabpanel" aria-labelledby="plan-bac-1-tab">
+              <h4>2e année</h4>
+                <div class="row g-4">
+                <div class="col-md-6">
+                  <p class="plan-semestre">Semestre I</p>
+                  <div class="plan-groupe">
+                    <h6>Disciplines d'appui <span>4 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Anglais</li>
+                      <li>Technique de communication</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Mathématiques <span>9 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Calcul numérique</li>
+                      <li>Probabilités et statistiques</li>
+                      <li>Analyse II</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Théorie de l'information <span>8 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Théorie et traitement du signal</li>
+                      <li>Mathématiques du signal</li>
+                      <li>MATLAB</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <p class="plan-semestre">Semestre II</p>
+                  <div class="plan-groupe">
+                    <h6>Électrotechnique <span>7 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Mesures électriques et électroniques</li>
+                      <li>Électrotechnique</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Programmation orientée objet <span>8 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Programmation C++</li>
+                      <li>Bases de données</li>
+                    </ul>
+                  </div>
+                  <div class="plan-groupe">
+                    <h6>Projets <span>9 crédits</span></h6>
+                    <ul class="plan-liste plan-liste-1">
+                      <li>Projets bases de données et programmation</li>
+                      <li>Projets TV, multimédia et infographie</li>
+                      <li>Projets électrotechnique, électronique et systèmes</li>
+                    </ul>
+                  </div>
+                </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="plan-bac-2" role="tabpanel" aria-labelledby="plan-bac-2-tab">
+              <h4>3e année</h4>
+                <p class="plan-info"><i class="bi bi-info-circle"></i> Le programme de la 3e année est communiqué par le
+                  <a href="contact.html">service des admissions</a>.</p>
+            </div>
+            </div>
           </div>
-        
-        </section><!-- End Featured Section -->
+        </div>
+      </div>
+    </section>
 
-        <section id="featured" class="featured">
-      
-            <div class="section-title">
-                <h2>Répartition des enseignements- 2eme Année</h2>
-                <p>SEMESTRE I</p>
-            </div>
-            <div class="container">
-              <div class="row">
-                <div class="col-lg-4">
-                  <div class="icon-box">
-                    <i class="bi bi-card-checklist"></i>
-                    <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Discipline d'Appuis : 4 Crédits Crédits</a></h3> -->
-                    <h3>Discipline d'Appuis : 4 Crédits Crédits</h3>
-                    <p>
-                        <ul>
-                            <li></i>Anglais.</li>
-                            <li>Technique de Communication.</li>
-                            
-                          </ul>
-                    </p>
-                  </div>
-                </div>
-                <div class="col-lg-4 mt-4 mt-lg-0">
-                  <div class="icon-box">
-                    <i class="bi bi-card-checklist"></i>
-                    <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Mathématiques : 9 Crédits</a></h3> -->
-                    <h3>Mathématiques : 9 Crédits</h3>
-                    <p>
-                        <ul>
-                            <li>Calcul Numérique.</li>
-                            <li>Probabilités Statistiques.</li>
-                            <li>Analyse II.</li>
-                            
-                          </ul>
-                    </p>
-                  </div>
-                </div>
-                <div class="col-lg-4 mt-4 mt-lg-0">
-                  <div class="icon-box">
-                    <i class="bi bi-card-checklist"></i>
-                    <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Théorie de l'Information : 8 Crédits</a></h3> -->
-                    <h3>Théorie de l'Information : 8 Crédits</h3>
-                    <p>
-                        <ul>
-                            <li>Théorie et Traitement du Signal.</li>
-                            <li>Maths su Signal.</li>
-                            <li>MatLab.</li>
-                            
-                          </ul>
-                    </p>
-                  </div>
-                </div>
-              </div>
-      
-            </div>
-          </section><!-- End Featured Section -->
-        
-    
-          <section id="featured" class="featured">
-              
-              <div class="section-title">
-                  
-                <p>SEMESTRE II</p>
-              </div>
-              <div class="container">
-                <div class="row">
-                  <div class="col-lg-4">
-                    <div class="icon-box">
-                      <i class="bi bi-card-checklist"></i>
-                      <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Electrotechnique : 7 Crédits</a></h3> -->
-                      <h3>Electrotechnique : 7 Crédits</h3>
-                      <p>
-                          <ul>
-                              <li>Mesures Electriques et Electroniques.</li>
-                            <li>Electrotechnique.</li>
-                            
-                            </ul>
-                      </p>
-                    </div>
-                  </div>
-                  <div class="col-lg-4 mt-4 mt-lg-0">
-                    <div class="icon-box">
-                      <i class="bi bi-card-checklist"></i>
-                      <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Programmation Orienté Objet : 8 Crédits</a></h3> -->
-                      <h3>Programmation Orienté Objet : 8 Crédits</h3>
-                      <p>
-                          <ul>
-                              <li>Programmation C++.</li>
-                              <li>Base de Données</li>
-                              
-                              
-                            </ul>
-                      </p>
-                    </div>
-                  </div>
-                  <div class="col-lg-4 mt-4 mt-lg-0">
-                    <div class="icon-box">
-                      <i class="bi bi-card-checklist"></i>
-                      <!-- Gadus NIYONZIMA - ancien titre cliquable conserve : <h3><a href="">Projets : 9 Crédits</a></h3> -->
-                      <h3>Projets : 9 Crédits</h3>
-                      <p>
-                          <ul>
-                              <li>Projets de Base de Données et Programmation</li>
-                              <li>Projets TV, Multimedia et Infographisme</li>
-                              <li>Projets Electrotechnique/Electronique et Systemes.</li>
-                              
-                            </ul>
-                      </p>
-                    </div>
-                  </div>
-                </div>
-        
-              </div>
-            
-            </section><!-- End Featured Section -->
-      
-
+    <section class="filiere-cta">
+      <div class="container text-center" data-aos="fade-up">
+        <h3>Envie de rejoindre le Baccalauréat ?</h3>
+        <p>Le service des admissions répond à toutes vos questions sur les parcours, l'admission et l'inscription.</p>
+        <a href="inscription.html" class="filiere-btn">S'inscrire</a>
+        <a href="contact.html" class="filiere-btn outline">Nous contacter</a>
+        <a href="tel:+25779380018" class="filiere-btn outline"><i class="bi bi-telephone"></i> +257 79 380 018</a>
+      </div>
+    </section>
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
