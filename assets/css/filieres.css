@@ -49,3 +49,18 @@
 .plan-info { background: var(--initel-fond-clair, #e8eef8); border-radius: 10px; padding: 18px 20px; margin: 0; }
 .plan-info i { color: var(--initel-bleu, #2a6ad0); margin-right: 6px; }
 #gestion, #telecom, #tic, #specialisations, #parcours, #plan-etudes { scroll-margin-top: 100px; }
+
+/* Gadus NIYONZIMA - Lot J : cartes des pages Programmes et Prepa */
+.prog-section { padding: 60px 0; }
+.prog-section-alt { background: var(--initel-fond-clair, #e8eef8); }
+.prog-carte { display: flex; flex-direction: column; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 24px rgba(20, 42, 91, .08); color: var(--initel-texte, #1f2a3d); transition: transform .2s, box-shadow .2s; }
+.prog-carte:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(20, 42, 91, .16); color: var(--initel-texte, #1f2a3d); }
+.prog-img { position: relative; height: 210px; overflow: hidden; }
+.prog-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.prog-carte:hover .prog-img img { transform: scale(1.05); }
+.prog-etiquette { position: absolute; left: 14px; bottom: 14px; background: var(--initel-bleu, #2a6ad0); color: #fff; font-size: 12px; font-weight: 600; border-radius: 50px; padding: 4px 12px; }
+.prog-corps { padding: 22px 24px; display: flex; flex-direction: column; flex: 1; }
+.prog-corps h4 { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 19px; color: var(--initel-nuit, #142a5b); margin-bottom: 8px; }
+.prog-corps p { line-height: 1.65; flex: 1; }
+.prog-lien { color: var(--initel-bleu, #2a6ad0); font-weight: 600; }
+#annee1, #annee2, #filieres-prepa, #cycles, #filieres, #parcours-bac { scroll-margin-top: 100px; }
