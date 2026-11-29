@@ -45,7 +45,8 @@
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Lot J : styles communs des pages de programmes -->
-  <link href="assets/css/filieres.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot K : numero de version pour forcer le rechargement du style -->
+  <link href="assets/css/filieres.css?v=2" rel="stylesheet">
 </head>
 
 <body>
@@ -102,12 +103,13 @@
                       <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                       <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Gestion</a></li> -->
                       <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu : <li><a href="informatique.html">Informatique</a></li> -->
-                      <li><a href="informatique.html">Informatique et télécommunications</a></li>
+                      <li><a href="informatique.html">Génie informatique et télécommunications</a></li>
                       <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu (filiere fusionnee avec Informatique) : <li><a href="telecom.html">Télécommunications</a></li> -->
                       <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
                       <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Télécommunication</a></li> -->
-                      <li><a href="electronique.html">Électronique</a></li>
-                      <li><a href="electrotechnique.html">Électrotechnique</a></li>
+                      <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu : <li><a href="electronique.html">Électronique</a></li> -->
+                      <li><a href="genie-electrique.html">Génie électrique</a></li>
+                      <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu (filiere fusionnee dans Genie electrique) : <li><a href="electrotechnique.html">Électrotechnique</a></li> -->
                       <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Technologie de l'Information et de Communication</a></li> -->
                       <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Technologie de l'Information et de Communication</a></li> -->
                       <li><a href="mecanique.html">Génie mécanique</a></li>
@@ -150,162 +152,40 @@
       </div>
   </header><!-- End Header -->
 
-  <section id="hero2" class="d-flex justify-content-center align-items-center">
-      <div class="container position-relative" data-aos="zoom-in" data-aos-delay="100">
-        <h1>Vous cherchez <br>un programme d'études?</h1>
-        <h2>Bénéficiez d'une formation de haut niveau,</h2> 
-        <h2>tirez aussi parti de tous les avantages </h2> 
-        <h2>qui découlent de nos valeurs distinctives.</h2>
-       
-      </div>
-  </section>
+  <!-- Gadus NIYONZIMA - Lot K : page Programmes, design mosaique (tuiles photo). Version precedente : commit 8e6c848 dans l'historique Git. -->
+  <main id="main" class="pg">
+    <section class="pg-hero"><div class="container" data-aos="fade-up">
+      <h1>Nos programmes</h1>
+      <p>Trois cycles, quatre filières d'ingénieur et trois parcours de Baccalauréat, à Bujumbura.</p>
+    </div></section>
 
-   <!-- Gadus NIYONZIMA - Lot J : cartes des cycles et grille des filieres et parcours, avec des photos adaptees. Version precedente (dont l'ancien carrousel "Voir les programmes") : commit b3c160f dans l'historique Git. -->
-  <section id="cycles" class="prog-section">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title">
-        <h2>Nos cycles</h2>
-        <p>Trois cycles de formation</p>
-      </div>
+    <section id="cycles" class="pg-sec"><div class="container" data-aos="fade-up"><div class="row g-4">
+      <div class="col-lg-7"><a class="pg-tuile pg-grand" href="ingenieur.html"><img src="assets/img/events-131.jpg" alt="" loading="lazy"><div class="pg-tx"><span class="pg-badge">3 ans</span><h3>Cycle ingénieur</h3><p>Quatre filières de spécialisation, jusqu'au diplôme d'Ingénieur d'État.</p></div></a></div>
+      <div class="col-lg-5"><div class="row g-4 h-100">
+        <div class="col-12"><a class="pg-tuile" href="preparatoire.html"><img src="assets/img/about2.jpg" alt="" loading="lazy"><div class="pg-tx"><span class="pg-badge">2 ans</span><h4>Cycle préparatoire</h4><p>Les bases scientifiques et techniques, en mode projet, pour entrer en cycle ingénieur.</p></div></a></div>
+        <div class="col-12"><a class="pg-tuile" href="baccalaureat.html"><img src="assets/img/about4.jpg" alt="" loading="lazy"><div class="pg-tx"><span class="pg-badge">3 ans</span><h4>Baccalauréat</h4><p>Trois parcours en informatique : gestion, télécommunication, technologies de l'information.</p></div></a></div>
+      </div></div>
+    </div></div></section>
+
+    <section id="filieres" class="pg-sec"><div class="container" data-aos="fade-up">
+      <h2>Les 4 filières du cycle ingénieur</h2>
       <div class="row g-4">
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="preparatoire.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/about2.jpg" alt="Étudiants en train de travailler ensemble" loading="lazy">
-                <span class="prog-etiquette">2 ans</span></div>
-              <div class="prog-corps">
-                <h4>Cycle préparatoire</h4>
-                <p>Le cycle préparatoire intégré de l'INITELEMATIQUE vise un triple objectif : asseoir les fondamentaux scientifiques, toucher du doigt projets et réalisations qui font le métier d'ingénieur, personnaliser son cursus en testant jusqu'à 6 parcours.</p>
-                <span class="prog-lien">Découvrir le cycle <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="baccalaureat.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/about4.jpg" alt="Étudiants de l&#x27;INITELEMATIQUE sur leurs ordinateurs" loading="lazy">
-                <span class="prog-etiquette">3 ans</span></div>
-              <div class="prog-corps">
-                <h4>Baccalauréat</h4>
-                <p>Trois ans après le Diplôme d'État, avec trois parcours : informatique de gestion, informatique de télécommunication, technologie de l'information et de la communication.</p>
-                <span class="prog-lien">Découvrir le cycle <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="ingenieur.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/events-131.jpg" alt="Travaux pratiques au laboratoire de l&#x27;INITELEMATIQUE" loading="lazy">
-                <span class="prog-etiquette">3 ans</span></div>
-              <div class="prog-corps">
-                <h4>Cycle ingénieur</h4>
-                <p>Trois années de spécialisation après la prépa, dans cinq filières, jusqu'au diplôme d'Ingénieur d'État.</p>
-                <span class="prog-lien">Découvrir le cycle <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
+        <div class="col-md-6 col-xl-3"><a class="pg-tuile" href="informatique.html"><img src="assets/img/poto122.jpeg" alt="" loading="lazy"><div class="pg-tx"><h4>Génie informatique et télécommunications</h4><p>Spécialisations Informatique ou Télécommunications</p></div></a></div>
+        <div class="col-md-6 col-xl-3"><a class="pg-tuile" href="genie-electrique.html"><div class="pg-vide"><i class="bi bi-lightning-charge"></i></div><div class="pg-tx"><h4>Génie électrique</h4><p>Spécialisations Électronique ou Électrotechnique</p></div></a></div>
+        <div class="col-md-6 col-xl-3"><a class="pg-tuile" href="mecanique.html"><img src="assets/img/poto125.jpeg" alt="" loading="lazy"><div class="pg-tx"><h4>Génie mécanique</h4><p>Conception, fabrication, automatisation, maintenance</p></div></a></div>
+        <div class="col-md-6 col-xl-3"><a class="pg-tuile" href="civil.html"><img src="assets/img/programmes/civil-chantier.jpg" alt="" loading="lazy"><div class="pg-tx"><h4>Génie civil</h4><p>Bâtiments, routes, ponts, hydraulique</p></div></a></div>
       </div>
-    </div>
-  </section>
+    </div></section>
 
-  <section id="filieres" class="prog-section prog-section-alt">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title">
-        <h2>Cycle ingénieur</h2>
-        <p>Cinq filières</p>
-      </div>
-      <div class="row g-4 justify-content-center">
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="informatique.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto122.jpeg" alt="Étudiant ingénieur dans une salle de serveurs" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Informatique et télécommunications</h4>
-                <p>Tronc commun en 3e année, puis spécialisation Informatique ou Télécommunications.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="electronique.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/slide22.jpg" alt="Étudiant au laboratoire d&#x27;électronique" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Électronique</h4>
-                <p>Circuits et systèmes électroniques, traitement du signal, micro-ondes et communications.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="electrotechnique.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto124.jpeg" alt="Ingénieur devant une armoire électrique" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Électrotechnique</h4>
-                <p>Production, transport et distribution de l'énergie électrique, machines et réseaux.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="mecanique.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto125.jpeg" alt="Ligne de production automatisée" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Génie mécanique</h4>
-                <p>Conception et fabrication mécaniques, machines thermiques, automatisation et maintenance.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="civil.html" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/about22.jpg" alt="Étudiants de l&#x27;INITELEMATIQUE devant l&#x27;institut" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Génie civil</h4>
-                <p>Bâtiments, routes, ponts, hydraulique et organisation des chantiers.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="parcours-bac" class="prog-section">
-    <div class="container" data-aos="fade-up">
-      <div class="section-title">
-        <h2>Baccalauréat</h2>
-        <p>Trois parcours</p>
-      </div>
+    <section id="parcours-bac" class="pg-sec pg-dernier"><div class="container" data-aos="fade-up">
+      <h2>Les 3 parcours du Baccalauréat</h2>
       <div class="row g-4">
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="baccalaureat.html#gestion" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto11.jpeg" alt="Étudiante travaillant sur ordinateur" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Informatique de gestion</h4>
-                <p>Logiciels de gestion d'entreprise, bases de données et systèmes d'information.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="baccalaureat.html#telecom" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto6.jpg" alt="Technicienne dans une salle de réseaux" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Informatique de télécommunication</h4>
-                <p>Réseaux informatiques, transmission de données et services de télécommunication.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
-          <div class="col-lg-4 col-md-6 d-flex">
-            <a href="baccalaureat.html#tic" class="prog-carte w-100">
-              <div class="prog-img"><img src="assets/img/poto127.jpeg" alt="Étudiant développant sur plusieurs écrans" loading="lazy"></div>
-              <div class="prog-corps">
-                <h4>Technologie de l'information et de la communication</h4>
-                <p>Outils numériques, web et multimédia, gestion du parc informatique.</p>
-                <span class="prog-lien">Voir le programme <i class="bi bi-arrow-right"></i></span>
-              </div>
-            </a>
-          </div>
+        <div class="col-md-4"><a class="pg-tuile" href="baccalaureat.html#gestion"><img src="assets/img/poto11.jpeg" alt="" loading="lazy"><div class="pg-tx"><h4>Informatique de gestion</h4><p>Logiciels de gestion, bases de données, systèmes d'information</p></div></a></div>
+        <div class="col-md-4"><a class="pg-tuile" href="baccalaureat.html#telecom"><img src="assets/img/poto6.jpg" alt="" loading="lazy"><div class="pg-tx"><h4>Informatique de télécommunication</h4><p>Réseaux, transmission de données, services télécoms</p></div></a></div>
+        <div class="col-md-4"><a class="pg-tuile" href="baccalaureat.html#tic"><img src="assets/img/poto127.jpeg" alt="" loading="lazy"><div class="pg-tx"><h4>Technologie de l'information et de la communication</h4><p>Outils numériques, web et multimédia, parc informatique</p></div></a></div>
       </div>
-    </div>
-  </section>
+    </div></section>
+  </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
   <footer id="footer">
