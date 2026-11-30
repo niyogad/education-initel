@@ -184,76 +184,31 @@
   <link href="assets/css/charte-initelematique.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot L : mise en page de la page Centre de formation -->
+  <link href="assets/css/centre-formation.css?v=1" rel="stylesheet">
 
   <!-- ======= Hero ======= -->
-  <section class="cf-hero">
+  <!-- Gadus NIYONZIMA - Lot L : bandeau d'accueil refait (design A). Version precedente : commit 7489845 dans l'historique Git. -->
+  <section class="cfa-hero">
     <div class="container" data-aos="fade-up">
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <h1>Centre de formation professionnelle &amp; Fablab</h1>
-      -->
-      <h1>Polytech Fablab</h1>
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <p>Des formations pratiques aux métiers des technologies du futur, en ligne et sur place,
-        appuyées par un laboratoire de fabrication numérique au sein de l'Université Initelematique.</p>
-      -->
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <p>Centre de formation professionnelle et fablab de l'Université INITELEMATIQUE.
-        Des formations pratiques aux métiers techniques et numériques, en ligne et sur place.</p>
-      -->
-      <p>Centre de formation professionnelle et fablab de l'Université INITELEMATIQUE.
-        Une expertise internationale, au service des compétences dont le terrain a besoin.</p>
-      <a href="#filieres" class="btn-cf">Découvrir les filières</a>
-      <a href="#inscription" class="btn-cf outline">Se pré-inscrire</a>
+      <h1>Centre de formation Polytech Fablab</h1>
+      <p>Apprenez un métier du numérique ou de l'industrie par la pratique, sur les machines du fablab, à votre rythme.</p>
+      <a href="#inscription" class="cfa-btn">Pré-inscription</a>
+      <a href="#filieres" class="cfa-btn cfa-ghost">Nos filières</a>
     </div>
   </section>
 
   <main id="main">
 
     <!-- ======= Présentation ======= -->
-    <section id="presentation" class="about">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Présentation</h2>
-          <p>Apprendre en fabriquant</p>
-        </div>
-        <div class="row">
-          <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
-            <!-- Gadus NIYONZIMA - Ancienne image, conservée :
-            <img src="assets/img/about.jpg" class="img-fluid" alt="Étudiants en atelier">
-            -->
-            <!-- Gadus NIYONZIMA - Nouvelle image : apprenants sur postes informatiques -->
-            <!-- Gadus NIYONZIMA - Image précédente, conservée :
-            <img src="assets/img/centre-formation/cf-presentation.jpg" class="img-fluid rounded" alt="Apprenants travaillant sur des postes informatiques">
-            -->
-            <!-- Gadus NIYONZIMA - Nouvelle image : apprenant en montage électronique -->
-            <img src="assets/img/centre-formation/cf-fablab-montage.jpg" class="img-fluid rounded cf-img-lg" style="height: 420px; object-position: center 60%;" alt="Apprenant câblant un module électronique">
-          </div>
-          <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <h3>Un centre ouvert à tous ceux qui veulent un métier technique</h3>
-            -->
-            <h3>Une formation ouverte à tous les profils</h3>
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le centre de formation professionnelle forme aux compétences dont les entreprises ont besoin
-              aujourd'hui et demain. La pédagogie repose sur des projets concrets réalisés au fablab :
-              chaque apprenant conçoit, fabrique et documente ses propres réalisations.</p>
-            -->
-            <p>Le centre prépare aux compétences techniques recherchées par les entreprises et les institutions.
-              La pédagogie repose sur des projets concrets réalisés au fablab :
-              chaque apprenant conçoit, fabrique et documente ses propres réalisations.</p>
-            <ul>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <li><i class="bi bi-check-circle"></i> Étudiants de l'université qui veulent compléter leur cursus par la pratique</li>
-              -->
-              <li><i class="bi bi-check-circle"></i> Étudiants de l'Université INITELEMATIQUE souhaitant compléter leur cursus par la pratique</li>
-              <li><i class="bi bi-check-circle"></i> Jeunes diplômés à la recherche d'un premier emploi</li>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <li><i class="bi bi-check-circle"></i> Professionnels qui veulent monter en compétences</li>
-              -->
-              <li><i class="bi bi-check-circle"></i> Professionnels souhaitant développer leurs compétences</li>
-              <li><i class="bi bi-check-circle"></i> Personnes en reconversion professionnelle</li>
-            </ul>
-          </div>
+    <!-- Gadus NIYONZIMA - Lot L : publics en cartes (design A). Version precedente : commit 7489845. -->
+    <section id="presentation" class="cfa-publics">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-building"></i><h5>Étudiants de l'université</h5><p>Compléter leur cursus par la pratique</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-mortarboard"></i><h5>Jeunes diplômés</h5><p>Des compétences opérationnelles et un premier emploi</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-briefcase"></i><h5>Professionnels</h5><p>Monter en compétences et se certifier, le soir et le samedi</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-arrow-repeat"></i><h5>Reconversion</h5><p>Un nouveau métier en quelques mois, stage compris</p></div></div>
         </div>
       </div>
     </section>
@@ -274,228 +229,64 @@
     </section>
     <!-- Fin ajout Gadus NIYONZIMA -->
 
-    <!-- ======= Filières ======= -->
-    <section id="filieres" class="cf-alt">
+    <!-- ======= Formats ======= -->
+    <section id="formats" class="cfa-sec">
       <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Filières</h2>
-          <!-- Gadus NIYONZIMA - Ancien sous-titre et ancienne ligne, conservés :
-          <p>Trois filières pilotes pour commencer</p>
-        </div>
-        <div class="row gy-4">
-          -->
-          <!-- Gadus NIYONZIMA - Ancien sous-titre, conservé : <p>Cinq filières pour commencer</p> -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <p>Six filières pour commencer</p>
-          -->
-          <p>Six filières professionnalisantes</p>
-        </div>
-        <!-- Gadus NIYONZIMA - justify-content-center : centre la 2e rangée de cartes -->
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-embarque.jpg" class="cf-img" alt="Carte de prototypage électronique sur banc d'essai" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-cpu"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Systèmes embarqués &amp; IoT</h4>
-              -->
-              <h4>Systèmes embarqués et IoT</h4>
-              <ul>
-                <li>Microcontrôleurs et programmation en C</li>
-                <li>Capteurs, actionneurs et électronique de base</li>
-                <li>Objets connectés et transmission de données</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Robotique & automatisme -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <img src="assets/img/centre-formation/cf-robotique.jpg" class="cf-img" alt="Bras robotisé collaboratif équipé d'une ventouse de préhension" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-robot"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Robotique &amp; automatisme</h4>
-              -->
-              <h4>Robotique et automatisme</h4>
-              <ul>
-                <li>Robots mobiles : moteurs, capteurs et commande</li>
-                <li>Automates programmables et automatismes industriels</li>
-                <li>Bras robotisés et vision artificielle</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Fin ajout Gadus NIYONZIMA -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-impression3d.jpg" class="cf-img" alt="Imprimante 3D et modèle CAO sur tablette" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-box"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Impression 3D &amp; fabrication numérique</h4>
-              -->
-              <h4>Impression 3D et fabrication numérique</h4>
-              <ul>
-                <li>Conception assistée par ordinateur (CAO)</li>
-                <li>Impression 3D et découpe</li>
-                <li>Du prototype à la petite série</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-solaire.jpg" class="cf-img" style="object-position: center 40%;" alt="Câblage d'une installation photovoltaïque sur un toit" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-sun"></i>
-              <!-- Gadus NIYONZIMA - Ancien contenu, conservé :
-              <h4>Énergie solaire</h4>
-              <ul>
-                <li>Dimensionnement d'une installation photovoltaïque</li>
-                <li>Installation, câblage et sécurité</li>
-                <li>Maintenance et diagnostic</li>
-              </ul>
-              -->
-              <!-- Gadus NIYONZIMA - Filière élargie à toute l'énergie -->
-              <h4>Énergie</h4>
-              <ul>
-                <li>Solaire photovoltaïque : dimensionnement et installation</li>
-                <li>Stockage par batteries, onduleurs et réseaux électriques</li>
-                <li>Maintenance, diagnostic et sécurité électrique</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Informatique -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ancienne image, conservée :
-              <img src="assets/img/centre-formation/cf-presentation.jpg" class="cf-img" alt="Apprenants travaillant sur des postes informatiques" loading="lazy">
-              -->
-              <img src="assets/img/centre-formation/cf-informatique.jpg" class="cf-img" style="object-position: center 35%;" alt="Professionnelle IT examinant des serveurs de données dans un environnement moderne de centre de données" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-laptop"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Informatique</h4>
-              -->
-              <h4>Informatique et IA</h4>
-              <!-- Gadus NIYONZIMA - Ancienne liste, conservée :
-              <ul>
-                <li>Programmation et développement web</li>
-                <li>Réseaux et administration système</li>
-                <li>Bases de la cybersécurité</li>
-              </ul>
-              -->
-              <ul>
-                <li>Programmation et développement logiciel</li>
-                <li>Intelligence artificielle et données</li>
-                <li>Développement web et applications</li>
-                <li>Réseaux et administration système</li>
-                <li>Cybersécurité</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Audiovisuel -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <img src="assets/img/centre-formation/cf-audiovisuel.jpg" class="cf-img" alt="Cadreur filmant un plateau en studio" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-camera-video"></i>
-              <h4>Audiovisuel</h4>
-              <ul>
-                <li>Prise de vue et prise de son</li>
-                <li>Montage vidéo et post-production</li>
-                <li>Production de contenus numériques et pédagogiques</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Fin ajout Gadus NIYONZIMA -->
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-12">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <h4 class="text-center mb-3" style="font-family:Poppins,sans-serif;font-weight:600;">Filières prévues dans un second temps</h4>
-            -->
-            <h4 class="text-center mb-3" style="font-family:Poppins,sans-serif;font-weight:600;">Filières en développement</h4>
-            <!-- Gadus NIYONZIMA - Ancienne liste, conservée (Informatique et Audiovisuel sont devenues des filières) :
-            <p class="text-center">Robotique · Développement web · Cybersécurité · Maintenance industrielle ·
-              Audiovisuel · Génie électrique · Mécanique · Mécatronique</p>
-            -->
-            <!-- Gadus NIYONZIMA - Liste précédente, conservée (Robotique est devenue une filière) :
-            <p class="text-center">Robotique · Maintenance industrielle · Génie électrique · Mécanique · Mécatronique</p>
-            -->
-            <p class="text-center">Maintenance industrielle · Génie électrique · Mécanique · Mécatronique</p>
-          </div>
+        <h2>Trois formats, à votre rythme</h2>
+        <p class="cfa-sous">Les mêmes blocs de compétences, trois façons de les suivre</p>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="cfa-format"><h4>Parcours certifiant</h4><div class="cfa-duree">1 à 3 ans</div><ul><li>Soir et samedi, unité par unité</li><li>Attestation par unité, puis certificat de filière</li></ul></div></div>
+          <div class="col-md-4"><div class="cfa-format cfa-on"><h4>Bootcamp intensif</h4><div class="cfa-duree">6 à 8 mois</div><ul><li>Temps plein, en mode projet, avec stage</li><li>Certificat de filière et portfolio</li></ul></div></div>
+          <div class="col-md-4"><div class="cfa-format"><h4>Modules courts</h4><div class="cfa-duree">1 à 5 jours</div><ul><li>Pour les entreprises et les techniciens</li><li>Attestation de module</li></ul></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Modèle de formation ======= -->
-    <section id="modele">
+    <!-- ======= Filières ======= -->
+    <!-- Gadus NIYONZIMA - Lot L : six filieres avec leurs blocs et le socle commun (design A). Version precedente : commit 7489845. -->
+    <section id="filieres" class="cfa-sec cfa-alt">
       <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Modèle de formation</h2>
-          <p>Un format hybride : en ligne et au fablab</p>
+        <h2>Six filières</h2>
+        <p class="cfa-sous">Chaque bloc se valide séparément et donne une attestation</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-informatique.jpg" alt="Étudiante devant une baie de serveurs" loading="lazy"><span>5 blocs · 420 h</span></div><div class="cfa-tx"><h4>Informatique et IA</h4><div class="cfa-bloc"><span>Bases de données</span><b>60 h</b></div><div class="cfa-bloc"><span>Développement web</span><b>120 h</b></div><div class="cfa-bloc"><span>Réseaux et systèmes</span><b>120 h</b></div><div class="cfa-bloc"><span>Cybersécurité</span><b>60 h</b></div><div class="cfa-bloc"><span>Données et IA</span><b>60 h</b></div></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-embarque.jpg" alt="Carte électronique en cours de montage" loading="lazy"><span>4 blocs · 156 h</span></div><div class="cfa-tx"><h4>Systèmes embarqués et IoT</h4><div class="cfa-bloc"><span>Électronique de base</span><b>36 h</b></div><div class="cfa-bloc"><span>Microcontrôleurs</span><b>48 h</b></div><div class="cfa-bloc"><span>Objets connectés</span><b>36 h</b></div><div class="cfa-bloc"><span>Conception de cartes</span><b>36 h</b></div></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-robotique.jpg" alt="Bras robotisé" loading="lazy"><span>3 blocs · 144 h</span></div><div class="cfa-tx"><h4>Robotique et automatisme</h4><div class="cfa-bloc"><span>Automates programmables</span><b>60 h</b></div><div class="cfa-bloc"><span>Robotique mobile</span><b>36 h</b></div><div class="cfa-bloc"><span>Robotique industrielle</span><b>48 h</b></div></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-impression3d.jpg" alt="Imprimantes 3D en fonctionnement" loading="lazy"><span>4 blocs · 132 h</span></div><div class="cfa-tx"><h4>Impression 3D et fabrication</h4><div class="cfa-bloc"><span>Conception assistée par ordinateur</span><b>36 h</b></div><div class="cfa-bloc"><span>Découpe et usinage</span><b>24 h</b></div><div class="cfa-bloc"><span>Impression et scan 3D</span><b>36 h</b></div><div class="cfa-bloc"><span>Du prototype à la petite série</span><b>36 h</b></div></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-solaire.jpg" alt="Installation de panneaux solaires" loading="lazy"><span>3 blocs · 120 h</span></div><div class="cfa-tx"><h4>Énergie</h4><div class="cfa-bloc"><span>Solaire photovoltaïque</span><b>48 h</b></div><div class="cfa-bloc"><span>Stockage et conversion</span><b>36 h</b></div><div class="cfa-bloc"><span>Maintenance et sécurité</span><b>36 h</b></div></div></div></div>
+          <div class="col-md-6 col-lg-4"><div class="cfa-fil"><div class="cfa-ph"><img src="assets/img/centre-formation/cf-audiovisuel.jpg" alt="Tournage vidéo" loading="lazy"><span>3 blocs · 120 h</span></div><div class="cfa-tx"><h4>Audiovisuel</h4><div class="cfa-bloc"><span>Prise de vue et prise de son</span><b>36 h</b></div><div class="cfa-bloc"><span>Montage et post-production</span><b>48 h</b></div><div class="cfa-bloc"><span>Contenus numériques</span><b>36 h</b></div></div></div></div>
         </div>
-        <div class="row">
-          <div class="col-lg-6">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le format s'inspire de la <strong>Fab Academy</strong>, le programme international des fablabs :
-              les cours sont donnés à distance par des formateurs partenaires, et la pratique se fait
-              chaque semaine au fablab, avec un encadrant sur place.</p>
-            -->
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le format s'inspire de la <strong>Fab Academy</strong>, programme international de formation du réseau des fablabs :
-              les cours sont dispensés à distance par des formateurs partenaires, et la pratique a lieu
-              chaque semaine au fablab, sous la conduite d'un encadrant.</p>
-            -->
-            <p>La formation suit un format hybride éprouvé : les cours sont dispensés à distance
-              par des ingénieurs et des formateurs issus de l'industrie, et la pratique a lieu
-              chaque semaine au fablab, sous la conduite d'un encadrant.</p>
-            <div class="cf-step">
-              <div class="num">1</div>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <div><h5>Cours en ligne</h5><p>Une session par module avec les formateurs partenaires, accessible en direct ou en replay.</p></div>
-              -->
-              <div><h5>Cours en ligne</h5><p>Une session par module avec les formateurs partenaires, accessible en direct ou en différé.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">2</div>
-              <div><h5>Pratique au fablab</h5><p>L'apprenant réalise l'exercice de la semaine sur les machines, accompagné par l'encadrant local.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">3</div>
-              <div><h5>Documentation</h5><p>Chaque réalisation est documentée (photos, schémas, code) dans un portfolio personnel.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">4</div>
-              <div><h5>Projet final</h5><p>Un projet complet, présenté devant un jury, valide la formation.</p></div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <!-- Gadus NIYONZIMA - Ajout : photo d'un cours encadré -->
-            <img src="assets/img/centre-formation/cf-cours-en-ligne.jpg" class="cf-img-lg" style="object-position: center 35%;" alt="Formateur encadrant un groupe d'apprenants" loading="lazy">
-            <div class="cf-card">
-              <i class="bi bi-award"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Ce que l'apprenant obtient</h4>
-              -->
-              <h4>À l'issue de la formation</h4>
-              <ul>
-                <!-- Gadus NIYONZIMA - Ajout -->
-                <li>Des compétences alignées sur les standards de l'industrie</li>
-                <li>Des compétences pratiques, vérifiées sur des réalisations concrètes</li>
-                <li>Un portfolio à présenter aux employeurs</li>
-                <!-- Gadus NIYONZIMA - ancien texte conserve :
-                <li>Une attestation de formation du centre</li>
-                -->
-                <li>Une attestation de formation délivrée par le centre</li>
-                <li>L'accès au fablab pour ses propres projets</li>
-              </ul>
-            </div>
-          </div>
+        <h5 class="cfa-socle-titre">Socle commun, avant les filières si nécessaire · 216 h</h5>
+        <div class="cfa-socle"><div>Mathématiques appliquées <b>48 h</b></div><div>Algorithmique <b>48 h</b></div><div>Structures de données <b>36 h</b></div><div>Programmation Python et C <b>60 h</b></div><div>Outils et méthodes <b>24 h</b></div></div>
+        <p class="cfa-note">Filières en développement : maintenance industrielle, génie électrique, mécanique et mécatronique.</p>
+      </div>
+    </section>
+
+    <!-- ======= Modèle de formation ======= -->
+    <!-- Gadus NIYONZIMA - Lot L : parcours de l'apprenant en 5 etapes (design A). Version precedente : commit 7489845. -->
+    <section id="modele" class="cfa-sec">
+      <div class="container" data-aos="fade-up">
+        <h2 class="text-center">Votre parcours</h2>
+        <p class="cfa-sous text-center">Un format hybride : cours en ligne avec des formateurs de l'industrie, pratique chaque semaine au fablab</p>
+        <div class="cfa-etapes">
+          <div class="cfa-et"><div class="cfa-num">1</div><h6>Orientation</h6><p>Entretien et test de positionnement</p></div>
+          <div class="cfa-et"><div class="cfa-num">2</div><h6>Socle commun</h6><p>Si nécessaire</p></div>
+          <div class="cfa-et"><div class="cfa-num">3</div><h6>Blocs de la filière</h6><p>Cours en ligne et pratique chaque semaine au fablab</p></div>
+          <div class="cfa-et"><div class="cfa-num">4</div><h6>Stage</h6><p>6 à 8 semaines en entreprise</p></div>
+          <div class="cfa-et"><div class="cfa-num">5</div><h6>Certificat</h6><p>Projet final devant un jury et portfolio</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Exécution de marchés ======= -->
+    <section id="marches" class="cfa-sec cfa-alt">
+      <div class="container" data-aos="fade-up">
+        <h2>Exécution de marchés</h2>
+        <p class="cfa-sous">Des techniciens formés pour réaliser des prestations, puis des ingénieurs pour piloter les marchés</p>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="cfa-marche"><small>Phase 1</small><h5>Techniciens d'exécution</h5><p>Lire un marché, préparer, exécuter, rendre compte, stage sur un vrai marché</p></div></div>
+          <div class="col-md-4"><div class="cfa-marche"><small>L'équipe</small><h5>Équipe d'exécution Polytech Fablab</h5><p>Réseaux, solaire, objets connectés, fabrication, audiovisuel pour des clients</p></div></div>
+          <div class="col-md-4"><div class="cfa-marche"><small>Phase 2</small><h5>Ingénieurs</h5><p>Réglementation, appels d'offres, pilotage de l'exécution, gestion des risques</p></div></div>
         </div>
       </div>
     </section>
