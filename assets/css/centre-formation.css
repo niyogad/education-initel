@@ -53,3 +53,23 @@
 #modele .cfa-et h6 { color: #fff; }
 #modele .cfa-et p { color: var(--b-texte-clair, #c9d8f3); }
 #modele .cfa-et::before { background: rgba(255, 255, 255, .2); }
+
+/* Lot M : pages du centre de formation (bandeau court, cartes Decouvrir, liens Voir aussi) */
+.cfa-hero-sous { padding: 130px 0 70px; }
+.cfa-hero-sous h1 { font-size: 38px; }
+.cfa-ariane { font-size: 14px; color: #c9d8f3; margin-bottom: 10px; }
+.cfa-ariane a { color: #fff; }
+.cfa-ariane i { font-size: 11px; margin: 0 4px; }
+.cfa-carte { display: flex; flex-direction: column; height: 100%; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 24px rgba(20, 42, 91, .1); transition: transform .2s, box-shadow .2s; }
+.cfa-carte:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(20, 42, 91, .16); }
+.cfa-carte img { width: 100%; height: 180px; object-fit: cover; }
+.cfa-carte div { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+.cfa-carte h4 { font-family: "Poppins", sans-serif; font-weight: 700; color: #142a5b; font-size: 20px; }
+.cfa-carte p { color: #656d7a; flex: 1; }
+.cfa-carte span { font-weight: 600; color: #2a6ad0; }
+.cfa-suite { padding: 40px 0 60px; }
+.cfa-suite-liens { display: flex; gap: 14px; flex-wrap: wrap; }
+.cfa-suite-liens a { flex: 1; min-width: 220px; border: 2px solid #d3e3fd; border-radius: 14px; padding: 14px 20px; font-weight: 600; color: #142a5b; display: block; }
+.cfa-suite-liens a span { display: block; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: #656d7a; }
+.cfa-suite-liens a:hover { border-color: #2a6ad0; color: #2a6ad0; }
+@media (max-width: 767px) { .cfa-hero-sous { padding: 110px 0 50px; } .cfa-hero-sous h1 { font-size: 30px; } }
