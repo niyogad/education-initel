@@ -64,3 +64,39 @@
 .prog-corps p { line-height: 1.65; flex: 1; }
 .prog-lien { color: var(--initel-bleu, #2a6ad0); font-weight: 600; }
 #annee1, #annee2, #filieres-prepa, #cycles, #filieres, #parcours-bac { scroll-margin-top: 100px; }
+
+/* Gadus NIYONZIMA - Lot K : emplacement sans photo (en attente d'une photo libre de droits fournie par l'ecole) */
+.photo-attente { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 320px; border-radius: 14px;
+  background: linear-gradient(135deg, #142a5b, var(--initel-bleu, #2a6ad0)); color: #fff; box-shadow: 0 18px 40px rgba(20, 42, 91, .18); }
+.photo-attente i { font-size: 72px; opacity: .9; }
+.photo-attente span { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 20px; }
+.photo-attente-carte { min-height: 0; height: 100%; border-radius: 0; box-shadow: none; }
+.photo-attente-carte i { font-size: 56px; }
+#electronique, #electrotechnique { scroll-margin-top: 100px; }
+
+/* Gadus NIYONZIMA - Lot K : page Programmes, design mosaique (tuiles photo) */
+.pg-hero { padding: 130px 0 20px; }
+.pg-hero h1 { font-family: "Poppins", sans-serif; font-weight: 800; color: var(--initel-nuit, #142a5b); font-size: 46px; }
+.pg-hero p { color: var(--initel-texte-secondaire, #656d7a); font-size: 18px; max-width: 640px; }
+.pg-sec { padding: 30px 0; }
+.pg-dernier { padding-bottom: 70px; }
+.pg-sec h2 { font-family: "Poppins", sans-serif; font-weight: 800; color: var(--initel-nuit, #142a5b); font-size: 26px; margin-bottom: 18px; }
+.pg-tuile { position: relative; display: block; border-radius: 20px; overflow: hidden; height: 100%; min-height: 240px; color: #fff; }
+.pg-tuile img, .pg-tuile .pg-vide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.pg-tuile:hover img { transform: scale(1.06); }
+.pg-tuile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13, 30, 66, 0) 30%, rgba(13, 30, 66, .92) 100%); }
+.pg-tx { position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; z-index: 1; }
+.pg-tuile h3, .pg-tuile h4 { font-family: "Poppins", sans-serif; color: #fff; margin: 6px 0; }
+.pg-tuile h3 { font-weight: 800; font-size: 30px; }
+.pg-tuile h4 { font-weight: 700; font-size: 19px; }
+.pg-tuile p { color: #dce6f7; margin: 0; font-size: 14px; }
+.pg-tuile:hover { color: #fff; }
+.pg-badge { display: inline-block; background: var(--initel-bleu, #2a6ad0); border-radius: 50px; padding: 3px 12px; font-size: 12px; font-weight: 700; }
+.pg-grand { min-height: 420px; }
+.pg-vide { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #142a5b, var(--initel-bleu, #2a6ad0)); }
+.pg-vide i { font-size: 56px; opacity: .9; }
+
+/* Lot N : photo en tete des cartes de specialisation */
+.filiere-spec-ph { margin: -30px -30px 22px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 10px 10px 0 0; }
+.filiere-spec-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.filiere-spec-ph.photo-attente { min-height: 0; }

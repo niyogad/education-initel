@@ -8,6 +8,9 @@
 
   <!-- Gadus NIYONZIMA - ancien titre conserve : <title>Electronique</title> -->
   <title>Électrotechnique – Université INITELEMATIQUE</title>
+  <!-- Gadus NIYONZIMA - Lot K : la filiere Électrotechnique fait partie de Genie electrique -->
+  <meta http-equiv="refresh" content="0; url=genie-electrique.html#electrotechnique">
+  <link rel="canonical" href="https://www.initelematique.bi/genie-electrique.html">
   <!-- Gadus NIYONZIMA - Ancienne ligne conservée : <meta content="" name="description"> -->
   <meta content="Université INITELEMATIQUE, Bujumbura : Institut Supérieur d'Ingénieurs et Cadres Techniciens en Génie Informatique, Télécommunications et Technologies Avancées." name="description">
   <meta content="" name="keywords">
@@ -45,7 +48,8 @@
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Lot H : mise en page des pages filieres -->
-  <link href="assets/css/filieres.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot K : numero de version pour forcer le rechargement du style -->
+  <link href="assets/css/filieres.css?v=4" rel="stylesheet">
 </head>
 
 <body>
@@ -99,12 +103,13 @@
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu : <li><a href="informatique.html">Informatique</a></li> -->
-                    <li><a href="informatique.html">Informatique et télécommunications</a></li>
+                    <li><a href="informatique.html">Génie informatique et télécommunications</a></li>
                     <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu (filiere fusionnee avec Informatique) : <li><a href="telecom.html">Télécommunications</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Télécommunication</a></li> -->
-                    <li><a href="electronique.html">Électronique</a></li>
-                    <li><a href="electrotechnique.html">Électrotechnique</a></li>
+                    <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu : <li><a href="electronique.html">Électronique</a></li> -->
+                    <li><a href="genie-electrique.html">Génie électrique</a></li>
+                    <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu (filiere fusionnee dans Genie electrique) : <li><a href="electrotechnique.html">Électrotechnique</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Technologie de l'Information et de Communication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Technologie de l'Information et de Communication</a></li> -->
                     <li><a href="mecanique.html">Génie mécanique</a></li>
@@ -121,11 +126,18 @@
           <!-- Gadus NIYONZIMA - Ajout : menu Centre de formation professionnelle -->
           <li class="dropdown"><a href="centre-formation.html"><span>Centre de formation</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
+              <!-- Gadus NIYONZIMA - Lot M : le centre de formation est reparti sur 4 pages. Ancien menu conserve :
               <li><a href="centre-formation.html#presentation">Présentation</a></li>
               <li><a href="centre-formation.html#filieres">Filières</a></li>
               <li><a href="centre-formation.html#modele">Modèle de formation</a></li>
               <li><a href="centre-formation.html#fablab">Le fablab</a></li>
               <li><a href="centre-formation.html#partenaires">Partenaires</a></li>
+              <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
+              -->
+              <li><a href="centre-formation.html">Présentation</a></li>
+              <li><a href="cf-filieres.html">Filières</a></li>
+              <li><a href="cf-parcours.html">Parcours</a></li>
+              <li><a href="cf-entreprises.html">Entreprises</a></li>
               <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
             </ul>
           </li>
@@ -147,122 +159,11 @@
    </header><!-- End Header -->
 
   <main id="main">
-    <!-- Gadus NIYONZIMA - Lot H : page refaite (presentation, secteurs, plan d'etudes par annee) avec les cours fournis par l'ecole. Version precedente : commit b3987e7 dans l'historique Git. -->
-    <div class="breadcrumbs" data-aos="fade-in">
-      <div class="container">
-        <h2>Génie électrotechnique</h2>
-        <p><a href="programmes.html" style="color:#fff">Programmes</a> › <a href="ingenieur.html" style="color:#fff">Cycle ingénieur</a> › Électrotechnique</p>
-      </div>
-    </div>
-
-    <section id="presentation" class="filiere-intro">
-      <div class="container" data-aos="fade-up">
-        <div class="row g-5 align-items-center">
-          <div class="col-lg-7">
-            <span class="filiere-etiquette">Cycle ingénieur · Ingénieur d'État</span>
-            <h3>Génie électrotechnique</h3>
-            <p>La filière Électrotechnique forme des ingénieurs capables de concevoir, installer et exploiter les systèmes de production, de transport et de distribution de l'énergie électrique, ainsi que les équipements qui l'utilisent.</p>
-            <p>La formation couvre les machines électriques, les réseaux de transport et de distribution, la haute tension, la protection des réseaux, l'électronique de puissance et la commande des machines, avec des travaux pratiques en atelier.</p>
-            <h5>Secteurs d'activité</h5>
-            <p>Production et distribution d'électricité, énergies renouvelables, industrie et maintenance, installations électriques du bâtiment, bureaux d'études et sociétés d'ingénierie.</p>
-            <ul class="filiere-faits">
-              <li><i class="bi bi-calendar3"></i><span><strong>Durée</strong> 3 ans (3e, 4e et 5e année)</span></li>
-              <li><i class="bi bi-box-arrow-in-right"></i><span><strong>Accès</strong> après le <a href="preparatoire.html">cycle préparatoire</a></span></li>
-              <li><i class="bi bi-mortarboard"></i><span><strong>Diplôme</strong> Ingénieur d'État</span></li>
-            </ul>
-          </div>
-          <div class="col-lg-5">
-            <img src="assets/img/poto124.jpeg" class="img-fluid filiere-photo" alt="Ingénieur devant une armoire électrique" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="plan-etudes" class="filiere-plan">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Plan d'études</h2>
-          <p>Les cours, année par année</p>
-        </div>
-        <div class="row g-4">
-          <div class="col-lg-4">
-            <div class="nav flex-column nav-pills" role="tablist" aria-orientation="vertical">
-            <button class="nav-link active" id="plan-electrotechnique-0-tab" data-bs-toggle="pill" data-bs-target="#plan-electrotechnique-0" type="button" role="tab" aria-controls="plan-electrotechnique-0" aria-selected="true">3e année</button>
-            <button class="nav-link" id="plan-electrotechnique-1-tab" data-bs-toggle="pill" data-bs-target="#plan-electrotechnique-1" type="button" role="tab" aria-controls="plan-electrotechnique-1" aria-selected="false">4e année</button>
-            <button class="nav-link" id="plan-electrotechnique-2-tab" data-bs-toggle="pill" data-bs-target="#plan-electrotechnique-2" type="button" role="tab" aria-controls="plan-electrotechnique-2" aria-selected="false">5e année</button>
-            </div>
-          </div>
-          <div class="col-lg-8">
-            <div class="tab-content filiere-plan-contenu">
-            <div class="tab-pane fade show active" id="plan-electrotechnique-0" role="tabpanel" aria-labelledby="plan-electrotechnique-0-tab">
-              <h4>3e année</h4>
-              <ul class="plan-liste">
-                  <li>Logique combinatoire et séquentielle</li>
-                  <li>Fonctionnement et exploitation des réseaux</li>
-                  <li>Asservissement</li>
-                  <li>Modélisation des réseaux</li>
-                  <li>Analyse des réseaux de transport et de distribution</li>
-                  <li>Analyse numérique et informatique</li>
-                  <li>Métrologie et instrumentation</li>
-                  <li>Électrotechnique et électronique générale</li>
-                  <li>Théorie des champs électromagnétiques</li>
-                  <li>Logique et calculateurs</li>
-                  <li>Anglais technique 1</li>
-                  <li>Instrumentation et mesures</li>
-                  <li>Signaux et systèmes</li>
-                  <li>Matériaux et techniques de haute tension</li>
-                  <li>Électronique analogique et numérique</li>
-              </ul>
-            </div>
-            <div class="tab-pane fade" id="plan-electrotechnique-1" role="tabpanel" aria-labelledby="plan-electrotechnique-1-tab">
-              <h4>4e année</h4>
-              <ul class="plan-liste">
-                  <li>Machines électriques 1</li>
-                  <li>Appareillage et schémas électriques</li>
-                  <li>Asservissement et régulation</li>
-                  <li>Anglais technique 2</li>
-                  <li>Analyse des réseaux de transport et de distribution</li>
-                  <li>Machines électriques 2</li>
-                  <li>Échanges thermiques</li>
-                  <li>Construction de machines électriques</li>
-                  <li>Modélisation des machines électriques</li>
-                  <li>Production de l'énergie électrique</li>
-                  <li>Commandes électriques</li>
-                  <li>Microprocesseurs</li>
-                  <li>Techniques de haute tension</li>
-                  <li>Électronique de puissance</li>
-              </ul>
-            </div>
-            <div class="tab-pane fade" id="plan-electrotechnique-2" role="tabpanel" aria-labelledby="plan-electrotechnique-2-tab">
-              <h4>5e année</h4>
-              <ul class="plan-liste">
-                  <li>Sécurité industrielle</li>
-                  <li>Régimes transitoires dans les systèmes électroénergétiques</li>
-                  <li>Fiabilité des réseaux électriques</li>
-                  <li>Protection des réseaux électriques</li>
-                  <li>Fonctionnement et exploitation des réseaux</li>
-                  <li>Machines électriques des machines électrique</li>
-                  <li>Construction de machines électriques 2</li>
-                  <li>Fiabilité des machines électriques</li>
-                  <li>Microprocesseurs</li>
-                  <li>Commande des machines électriques 2</li>
-                  <li>Systèmes asservis</li>
-                  <li>Atelier et maintenance</li>
-              </ul>
-            </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="filiere-cta">
-      <div class="container text-center" data-aos="fade-up">
-        <h3>Envie de rejoindre la filière Électrotechnique ?</h3>
-        <p>Le service des admissions répond à toutes vos questions sur la filière, l'admission et l'inscription.</p>
-        <a href="inscription.html" class="filiere-btn">S'inscrire</a>
-        <a href="contact.html" class="filiere-btn outline">Nous contacter</a>
-        <a href="tel:+25779380018" class="filiere-btn outline"><i class="bi bi-telephone"></i> +257 79 380 018</a>
+    <!-- Gadus NIYONZIMA - Lot K : ancienne page Électrotechnique, version precedente : commit 8e6c848 dans l'historique Git. -->
+    <section class="filiere-intro">
+      <div class="container text-center">
+        <h3>La spécialisation Électrotechnique a déménagé</h3>
+        <p>Elle fait désormais partie de la filière <a href="genie-electrique.html#electrotechnique">Génie électrique</a>.</p>
       </div>
     </section>
   </main><!-- End #main -->
@@ -311,8 +212,10 @@
           <div class="col-lg-3 col-md-6 footer-links">
             <h4>Centre de formation</h4>
             <ul>
-              <li><a href="centre-formation.html#filieres">Les six filières</a></li>
-              <li><a href="centre-formation.html#fablab">Le fablab</a></li>
+              <!-- Gadus NIYONZIMA - Lot M, ancien lien : <li><a href="centre-formation.html#filieres">Les six filières</a></li> -->
+              <li><a href="cf-filieres.html">Les six filières</a></li>
+              <!-- Gadus NIYONZIMA - Lot M, ancien lien : <li><a href="centre-formation.html#fablab">Le fablab</a></li> -->
+              <li><a href="cf-parcours.html#fablab">Le fablab</a></li>
               <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
               <!-- Gadus NIYONZIMA : ancien lien https://polytechfablab.moodlecloud.com (essai terminé nov. 2026), remplacé par Gnomio -->
               <!-- Gadus NIYONZIMA - lien etudiant.initelematique.bi : ancien lien https://polytechfablab.gnomio.com, remplace par l adresse pro (nov. 2026) -->

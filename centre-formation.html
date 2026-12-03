@@ -46,6 +46,14 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+  <!-- Gadus NIYONZIMA - Lot M : les anciens liens vers une section deplacee ouvrent la nouvelle page -->
+  <script>
+    (function () {
+      var n = { filieres: "cf-filieres.html", modele: "cf-parcours.html", approche: "cf-parcours.html#approche", fablab: "cf-parcours.html#fablab",
+                marches: "cf-entreprises.html", partenaires: "cf-entreprises.html#partenaires" }[location.hash.slice(1)];
+      if (n) location.replace(n);
+    })();
+  </script>
 </head>
 
 <body>
@@ -100,12 +108,13 @@
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Gestion</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu : <li><a href="informatique.html">Informatique</a></li> -->
-                    <li><a href="informatique.html">Informatique et télécommunications</a></li>
+                    <li><a href="informatique.html">Génie informatique et télécommunications</a></li>
                     <!-- Gadus NIYONZIMA - Lot H, ancien lien du menu (filiere fusionnee avec Informatique) : <li><a href="telecom.html">Télécommunications</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Informatique de Télécommunication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Informatique de Télécommunication</a></li> -->
-                    <li><a href="electronique.html">Électronique</a></li>
-                    <li><a href="electrotechnique.html">Électrotechnique</a></li>
+                    <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu : <li><a href="electronique.html">Électronique</a></li> -->
+                    <li><a href="genie-electrique.html">Génie électrique</a></li>
+                    <!-- Gadus NIYONZIMA - Lot K, ancien lien du menu (filiere fusionnee dans Genie electrique) : <li><a href="electrotechnique.html">Électrotechnique</a></li> -->
                     <!-- Gadus NIYONZIMA - ancien texte conserve : <li><a href="#">Technologie de l'Information et de Communication</a></li> -->
                     <!-- Gadus NIYONZIMA - Lot C cycles, ancien texte conserve : <li><a href="ingenieur.html">Technologie de l'Information et de Communication</a></li> -->
                     <li><a href="mecanique.html">Génie mécanique</a></li>
@@ -122,11 +131,18 @@
           <!-- Gadus NIYONZIMA - Ajout : menu Centre de formation professionnelle -->
           <li class="dropdown"><a class="active" href="centre-formation.html"><span>Centre de formation</span> <i class="bi bi-chevron-down"></i></a>
             <ul>
+              <!-- Gadus NIYONZIMA - Lot M : le centre de formation est reparti sur 4 pages. Ancien menu conserve :
               <li><a href="centre-formation.html#presentation">Présentation</a></li>
               <li><a href="centre-formation.html#filieres">Filières</a></li>
               <li><a href="centre-formation.html#modele">Modèle de formation</a></li>
               <li><a href="centre-formation.html#fablab">Le fablab</a></li>
               <li><a href="centre-formation.html#partenaires">Partenaires</a></li>
+              <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
+              -->
+              <li><a href="centre-formation.html">Présentation</a></li>
+              <li><a href="cf-filieres.html">Filières</a></li>
+              <li><a href="cf-parcours.html">Parcours</a></li>
+              <li><a href="cf-entreprises.html">Entreprises</a></li>
               <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
             </ul>
           </li>
@@ -183,411 +199,59 @@
   <link href="assets/css/charte-initelematique.css" rel="stylesheet">
   <!-- Gadus NIYONZIMA - Design modele B (bleu nuit), charge apres la charte -->
   <link href="assets/css/theme-bleu-nuit.css" rel="stylesheet">
+  <!-- Gadus NIYONZIMA - Lot L : mise en page de la page Centre de formation -->
+  <link href="assets/css/centre-formation.css?v=2" rel="stylesheet">
 
   <!-- ======= Hero ======= -->
-  <section class="cf-hero">
+  <!-- Gadus NIYONZIMA - Lot L : bandeau d'accueil refait (design A). Version precedente : commit 7489845 dans l'historique Git. -->
+  <section class="cfa-hero">
     <div class="container" data-aos="fade-up">
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <h1>Centre de formation professionnelle &amp; Fablab</h1>
-      -->
-      <h1>Polytech Fablab</h1>
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <p>Des formations pratiques aux métiers des technologies du futur, en ligne et sur place,
-        appuyées par un laboratoire de fabrication numérique au sein de l'Université Initelematique.</p>
-      -->
-      <!-- Gadus NIYONZIMA - ancien texte conserve :
-      <p>Centre de formation professionnelle et fablab de l'Université INITELEMATIQUE.
-        Des formations pratiques aux métiers techniques et numériques, en ligne et sur place.</p>
-      -->
-      <p>Centre de formation professionnelle et fablab de l'Université INITELEMATIQUE.
-        Une expertise internationale, au service des compétences dont le terrain a besoin.</p>
-      <a href="#filieres" class="btn-cf">Découvrir les filières</a>
-      <a href="#inscription" class="btn-cf outline">Se pré-inscrire</a>
+      <h1>Centre de formation Polytech Fablab</h1>
+      <p>Apprenez un métier du numérique ou de l'industrie par la pratique, sur les machines du fablab, à votre rythme.</p>
+      <a href="#inscription" class="cfa-btn">Pré-inscription</a>
+      <a href="cf-filieres.html" class="cfa-btn cfa-ghost">Nos filières</a><!-- Gadus NIYONZIMA - Lot M, ancien lien : #filieres -->
     </div>
   </section>
 
   <main id="main">
 
-    <!-- ======= Présentation ======= -->
-    <section id="presentation" class="about">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Présentation</h2>
-          <p>Apprendre en fabriquant</p>
-        </div>
-        <div class="row">
-          <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-left" data-aos-delay="100">
-            <!-- Gadus NIYONZIMA - Ancienne image, conservée :
-            <img src="assets/img/about.jpg" class="img-fluid" alt="Étudiants en atelier">
-            -->
-            <!-- Gadus NIYONZIMA - Nouvelle image : apprenants sur postes informatiques -->
-            <!-- Gadus NIYONZIMA - Image précédente, conservée :
-            <img src="assets/img/centre-formation/cf-presentation.jpg" class="img-fluid rounded" alt="Apprenants travaillant sur des postes informatiques">
-            -->
-            <!-- Gadus NIYONZIMA - Nouvelle image : apprenant en montage électronique -->
-            <img src="assets/img/centre-formation/cf-fablab-montage.jpg" class="img-fluid rounded cf-img-lg" style="height: 420px; object-position: center 60%;" alt="Apprenant câblant un module électronique">
-          </div>
-          <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <h3>Un centre ouvert à tous ceux qui veulent un métier technique</h3>
-            -->
-            <h3>Une formation ouverte à tous les profils</h3>
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le centre de formation professionnelle forme aux compétences dont les entreprises ont besoin
-              aujourd'hui et demain. La pédagogie repose sur des projets concrets réalisés au fablab :
-              chaque apprenant conçoit, fabrique et documente ses propres réalisations.</p>
-            -->
-            <p>Le centre prépare aux compétences techniques recherchées par les entreprises et les institutions.
-              La pédagogie repose sur des projets concrets réalisés au fablab :
-              chaque apprenant conçoit, fabrique et documente ses propres réalisations.</p>
-            <ul>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <li><i class="bi bi-check-circle"></i> Étudiants de l'université qui veulent compléter leur cursus par la pratique</li>
-              -->
-              <li><i class="bi bi-check-circle"></i> Étudiants de l'Université INITELEMATIQUE souhaitant compléter leur cursus par la pratique</li>
-              <li><i class="bi bi-check-circle"></i> Jeunes diplômés à la recherche d'un premier emploi</li>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <li><i class="bi bi-check-circle"></i> Professionnels qui veulent monter en compétences</li>
-              -->
-              <li><i class="bi bi-check-circle"></i> Professionnels souhaitant développer leurs compétences</li>
-              <li><i class="bi bi-check-circle"></i> Personnes en reconversion professionnelle</li>
-            </ul>
-          </div>
+    <section id="presentation" class="cfa-publics">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-building"></i><h5>Étudiants de l'université</h5><p>Compléter leur cursus par la pratique</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-mortarboard"></i><h5>Jeunes diplômés</h5><p>Des compétences opérationnelles et un premier emploi</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-briefcase"></i><h5>Professionnels</h5><p>Monter en compétences et se certifier, le soir et le samedi</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="cfa-pub"><i class="bi bi-arrow-repeat"></i><h5>Reconversion</h5><p>Un nouveau métier en quelques mois, stage compris</p></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Notre approche (Gadus NIYONZIMA - Ajout) ======= -->
-    <section id="approche">
+    <section id="formats" class="cfa-sec">
       <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Notre approche</h2>
-          <p>Des standards internationaux, adaptés aux réalités locales</p>
-        </div>
-        <div class="row gy-4">
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-patch-check"></i><h4>Une expertise reconnue</h4><p>Les programmes sont conçus selon les standards de l'industrie et de l'enseignement supérieur, dans les domaines de l'électronique embarquée, de l'énergie, des télécommunications et des systèmes numériques.</p></div></div>
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-diagram-3"></i><h4>Des méthodes éprouvées</h4><p>La pédagogie reprend les pratiques des écoles d'ingénieurs et des fablabs : apprentissage par projet, mise en situation, documentation des réalisations.</p></div></div>
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-tools"></i><h4>Des compétences utiles sur le terrain</h4><p>Les contenus répondent aux besoins concrets des entreprises et des institutions : maintenance, énergie, réseaux, fabrication et numérique.</p></div></div>
-        </div>
-      </div>
-    </section>
-    <!-- Fin ajout Gadus NIYONZIMA -->
-
-    <!-- ======= Filières ======= -->
-    <section id="filieres" class="cf-alt">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Filières</h2>
-          <!-- Gadus NIYONZIMA - Ancien sous-titre et ancienne ligne, conservés :
-          <p>Trois filières pilotes pour commencer</p>
-        </div>
-        <div class="row gy-4">
-          -->
-          <!-- Gadus NIYONZIMA - Ancien sous-titre, conservé : <p>Cinq filières pour commencer</p> -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <p>Six filières pour commencer</p>
-          -->
-          <p>Six filières professionnalisantes</p>
-        </div>
-        <!-- Gadus NIYONZIMA - justify-content-center : centre la 2e rangée de cartes -->
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-embarque.jpg" class="cf-img" alt="Carte de prototypage électronique sur banc d'essai" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-cpu"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Systèmes embarqués &amp; IoT</h4>
-              -->
-              <h4>Systèmes embarqués et IoT</h4>
-              <ul>
-                <li>Microcontrôleurs et programmation en C</li>
-                <li>Capteurs, actionneurs et électronique de base</li>
-                <li>Objets connectés et transmission de données</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Robotique & automatisme -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <img src="assets/img/centre-formation/cf-robotique.jpg" class="cf-img" alt="Bras robotisé collaboratif équipé d'une ventouse de préhension" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-robot"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Robotique &amp; automatisme</h4>
-              -->
-              <h4>Robotique et automatisme</h4>
-              <ul>
-                <li>Robots mobiles : moteurs, capteurs et commande</li>
-                <li>Automates programmables et automatismes industriels</li>
-                <li>Bras robotisés et vision artificielle</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Fin ajout Gadus NIYONZIMA -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-impression3d.jpg" class="cf-img" alt="Imprimante 3D et modèle CAO sur tablette" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-box"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Impression 3D &amp; fabrication numérique</h4>
-              -->
-              <h4>Impression 3D et fabrication numérique</h4>
-              <ul>
-                <li>Conception assistée par ordinateur (CAO)</li>
-                <li>Impression 3D et découpe</li>
-                <li>Du prototype à la petite série</li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ajout : photo de la filière -->
-              <img src="assets/img/centre-formation/cf-solaire.jpg" class="cf-img" style="object-position: center 40%;" alt="Câblage d'une installation photovoltaïque sur un toit" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-sun"></i>
-              <!-- Gadus NIYONZIMA - Ancien contenu, conservé :
-              <h4>Énergie solaire</h4>
-              <ul>
-                <li>Dimensionnement d'une installation photovoltaïque</li>
-                <li>Installation, câblage et sécurité</li>
-                <li>Maintenance et diagnostic</li>
-              </ul>
-              -->
-              <!-- Gadus NIYONZIMA - Filière élargie à toute l'énergie -->
-              <h4>Énergie</h4>
-              <ul>
-                <li>Solaire photovoltaïque : dimensionnement et installation</li>
-                <li>Stockage par batteries, onduleurs et réseaux électriques</li>
-                <li>Maintenance, diagnostic et sécurité électrique</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Informatique -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <!-- Gadus NIYONZIMA - Ancienne image, conservée :
-              <img src="assets/img/centre-formation/cf-presentation.jpg" class="cf-img" alt="Apprenants travaillant sur des postes informatiques" loading="lazy">
-              -->
-              <img src="assets/img/centre-formation/cf-informatique.jpg" class="cf-img" style="object-position: center 35%;" alt="Professionnelle IT examinant des serveurs de données dans un environnement moderne de centre de données" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-laptop"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Informatique</h4>
-              -->
-              <h4>Informatique et IA</h4>
-              <!-- Gadus NIYONZIMA - Ancienne liste, conservée :
-              <ul>
-                <li>Programmation et développement web</li>
-                <li>Réseaux et administration système</li>
-                <li>Bases de la cybersécurité</li>
-              </ul>
-              -->
-              <ul>
-                <li>Programmation et développement logiciel</li>
-                <li>Intelligence artificielle et données</li>
-                <li>Développement web et applications</li>
-                <li>Réseaux et administration système</li>
-                <li>Cybersécurité</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Gadus NIYONZIMA - Ajout : filière Audiovisuel -->
-          <div class="col-lg-4 col-md-6">
-            <div class="cf-card">
-              <img src="assets/img/centre-formation/cf-audiovisuel.jpg" class="cf-img" alt="Cadreur filmant un plateau en studio" loading="lazy">
-              <!-- Gadus NIYONZIMA - etiquette desactivee (repetee 6 fois) : <span class="cf-tag">Filière pilote</span><br> -->
-              <i class="bi bi-camera-video"></i>
-              <h4>Audiovisuel</h4>
-              <ul>
-                <li>Prise de vue et prise de son</li>
-                <li>Montage vidéo et post-production</li>
-                <li>Production de contenus numériques et pédagogiques</li>
-              </ul>
-            </div>
-          </div>
-          <!-- Fin ajout Gadus NIYONZIMA -->
-        </div>
-
-        <div class="row mt-5">
-          <div class="col-12">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <h4 class="text-center mb-3" style="font-family:Poppins,sans-serif;font-weight:600;">Filières prévues dans un second temps</h4>
-            -->
-            <h4 class="text-center mb-3" style="font-family:Poppins,sans-serif;font-weight:600;">Filières en développement</h4>
-            <!-- Gadus NIYONZIMA - Ancienne liste, conservée (Informatique et Audiovisuel sont devenues des filières) :
-            <p class="text-center">Robotique · Développement web · Cybersécurité · Maintenance industrielle ·
-              Audiovisuel · Génie électrique · Mécanique · Mécatronique</p>
-            -->
-            <!-- Gadus NIYONZIMA - Liste précédente, conservée (Robotique est devenue une filière) :
-            <p class="text-center">Robotique · Maintenance industrielle · Génie électrique · Mécanique · Mécatronique</p>
-            -->
-            <p class="text-center">Maintenance industrielle · Génie électrique · Mécanique · Mécatronique</p>
-          </div>
+        <h2>Trois formats, à votre rythme</h2>
+        <p class="cfa-sous">Les mêmes blocs de compétences, trois façons de les suivre</p>
+        <div class="row g-4">
+          <div class="col-md-4"><div class="cfa-format"><h4>Parcours certifiant</h4><div class="cfa-duree">1 à 3 ans</div><ul><li>Soir et samedi, unité par unité</li><li>Attestation par unité, puis certificat de filière</li></ul></div></div>
+          <div class="col-md-4"><div class="cfa-format cfa-on"><h4>Bootcamp intensif</h4><div class="cfa-duree">6 à 8 mois</div><ul><li>Temps plein, en mode projet, avec stage</li><li>Certificat de filière et portfolio</li></ul></div></div>
+          <div class="col-md-4"><div class="cfa-format"><h4>Modules courts</h4><div class="cfa-duree">1 à 5 jours</div><ul><li>Pour les entreprises et les techniciens</li><li>Attestation de module</li></ul></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Modèle de formation ======= -->
-    <section id="modele">
+    <!-- ======= Decouvrir le centre ======= -->
+    <!-- Gadus NIYONZIMA - Lot M : les sections detaillees sont reparties sur 3 pages (cf-filieres, cf-parcours, cf-entreprises). Version precedente : Lot L dans l'historique Git. -->
+    <section id="decouvrir" class="cfa-sec cfa-alt">
       <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Modèle de formation</h2>
-          <p>Un format hybride : en ligne et au fablab</p>
-        </div>
-        <div class="row">
-          <div class="col-lg-6">
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le format s'inspire de la <strong>Fab Academy</strong>, le programme international des fablabs :
-              les cours sont donnés à distance par des formateurs partenaires, et la pratique se fait
-              chaque semaine au fablab, avec un encadrant sur place.</p>
-            -->
-            <!-- Gadus NIYONZIMA - ancien texte conserve :
-            <p>Le format s'inspire de la <strong>Fab Academy</strong>, programme international de formation du réseau des fablabs :
-              les cours sont dispensés à distance par des formateurs partenaires, et la pratique a lieu
-              chaque semaine au fablab, sous la conduite d'un encadrant.</p>
-            -->
-            <p>La formation suit un format hybride éprouvé : les cours sont dispensés à distance
-              par des ingénieurs et des formateurs issus de l'industrie, et la pratique a lieu
-              chaque semaine au fablab, sous la conduite d'un encadrant.</p>
-            <div class="cf-step">
-              <div class="num">1</div>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <div><h5>Cours en ligne</h5><p>Une session par module avec les formateurs partenaires, accessible en direct ou en replay.</p></div>
-              -->
-              <div><h5>Cours en ligne</h5><p>Une session par module avec les formateurs partenaires, accessible en direct ou en différé.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">2</div>
-              <div><h5>Pratique au fablab</h5><p>L'apprenant réalise l'exercice de la semaine sur les machines, accompagné par l'encadrant local.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">3</div>
-              <div><h5>Documentation</h5><p>Chaque réalisation est documentée (photos, schémas, code) dans un portfolio personnel.</p></div>
-            </div>
-            <div class="cf-step">
-              <div class="num">4</div>
-              <div><h5>Projet final</h5><p>Un projet complet, présenté devant un jury, valide la formation.</p></div>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <!-- Gadus NIYONZIMA - Ajout : photo d'un cours encadré -->
-            <img src="assets/img/centre-formation/cf-cours-en-ligne.jpg" class="cf-img-lg" style="object-position: center 35%;" alt="Formateur encadrant un groupe d'apprenants" loading="lazy">
-            <div class="cf-card">
-              <i class="bi bi-award"></i>
-              <!-- Gadus NIYONZIMA - ancien texte conserve :
-              <h4>Ce que l'apprenant obtient</h4>
-              -->
-              <h4>À l'issue de la formation</h4>
-              <ul>
-                <!-- Gadus NIYONZIMA - Ajout -->
-                <li>Des compétences alignées sur les standards de l'industrie</li>
-                <li>Des compétences pratiques, vérifiées sur des réalisations concrètes</li>
-                <li>Un portfolio à présenter aux employeurs</li>
-                <!-- Gadus NIYONZIMA - ancien texte conserve :
-                <li>Une attestation de formation du centre</li>
-                -->
-                <li>Une attestation de formation délivrée par le centre</li>
-                <li>L'accès au fablab pour ses propres projets</li>
-              </ul>
-            </div>
-          </div>
+        <h2 class="text-center">Découvrir le centre</h2>
+        <p class="cfa-sous text-center">Tout ce qu'il faut savoir avant de vous inscrire</p>
+        <div class="row g-4">
+          <div class="col-lg-4"><a class="cfa-carte" href="cf-filieres.html"><img src="assets/img/centre-formation/cf-embarque.jpg" alt="" loading="lazy"><div><h4>Nos six filières</h4><p>Informatique et IA, systèmes embarqués, robotique, impression 3D, énergie, audiovisuel : les blocs et leurs volumes horaires.</p><span>En savoir plus <i class="bi bi-arrow-right"></i></span></div></a></div>
+          <div class="col-lg-4"><a class="cfa-carte" href="cf-parcours.html"><img src="assets/img/centre-formation/cf-fablab-montage.jpg" alt="" loading="lazy"><div><h4>Votre parcours</h4><p>De l'orientation au certificat : cours en ligne, pratique chaque semaine au fablab et stage en entreprise.</p><span>En savoir plus <i class="bi bi-arrow-right"></i></span></div></a></div>
+          <div class="col-lg-4"><a class="cfa-carte" href="cf-entreprises.html"><img src="assets/img/centre-formation/cf-fablab-solaire.jpg" alt="" loading="lazy"><div><h4>Entreprises et marchés</h4><p>Formation de techniciens d'exécution, équipe Polytech Fablab pour vos marchés et partenariats.</p><span>En savoir plus <i class="bi bi-arrow-right"></i></span></div></a></div>
         </div>
       </div>
     </section>
 
-    <!-- ======= Fablab ======= -->
-    <section id="fablab" class="cf-alt">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Le fablab</h2>
-          <p>Un laboratoire de fabrication au cœur de l'université</p>
-        </div>
-          <!-- Gadus NIYONZIMA - Ajout : mention photos non contractuelles -->
-          <p class="text-center mb-4"><em>Photos non contractuelles.</em></p>
-        <div class="row gy-4">
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-printer"></i><h4>Fabrication</h4><p>Imprimantes 3D et outils de découpe pour le prototypage.</p></div></div>
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-motherboard"></i><h4>Électronique</h4><p>Postes de soudage, instruments de mesure et cartes de développement.</p></div></div>
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-lightning-charge"></i><h4>Énergie</h4><p>Bancs d'essai solaires pour l'apprentissage et l'autonomie du laboratoire.</p></div></div>
-          -->
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-lightning-charge"></i><h4>Énergie</h4><p>Bancs d'essai photovoltaïques pour les travaux pratiques et l'alimentation du laboratoire.</p></div></div>
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-laptop"></i><h4>Postes informatiques</h4><p>Pour suivre les cours en ligne, concevoir et programmer.</p></div></div>
-          -->
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-laptop"></i><h4>Postes informatiques</h4><p>Postes dédiés aux cours en ligne, à la conception et à la programmation.</p></div></div>
-        </div>
-        <!-- Gadus NIYONZIMA - Ajout : galerie photo des activités du fablab -->
-        <div class="row gy-4 mt-2 cf-gallery">
-          <!-- Gadus NIYONZIMA - Photo précédente, conservée :
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-montage.jpg" style="object-position: top;" alt="Montage d'un module électronique" loading="lazy"></div>
-          -->
-          <!-- Gadus NIYONZIMA - Nouvelle photo : imprimantes 3D (sous la carte Fabrication) -->
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-impression3d.jpg" alt="Imprimantes 3D en cours d'impression" loading="lazy"></div>
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-soudure.jpg" alt="Soudure sur une carte électronique" loading="lazy"></div>
-          <!-- Gadus NIYONZIMA - Photo précédente, conservée :
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-maintenance.jpg" style="object-position: top;" alt="Maintenance d'un équipement électronique" loading="lazy"></div>
-          -->
-          <!-- Gadus NIYONZIMA - Nouvelle photo : pose de panneaux solaires (sous la carte Énergie) -->
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-solaire.jpg" alt="Pose de panneaux solaires sur un toit" loading="lazy"></div>
-          <div class="col-lg-3 col-6"><img src="assets/img/centre-formation/cf-fablab-programmation.jpg" alt="Programmation sur poste informatique" loading="lazy"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======= Partenaires ======= -->
-    <section id="partenaires">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Partenaires</h2>
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <p>Un réseau international</p>
-          -->
-          <p>Un partenariat international</p>
-        </div>
-        <div class="row gy-4">
-          <!-- Gadus NIYONZIMA : anciennes cartes partenaires conservees (4 cartes, decrivaient le fonctionnement interne)
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Burundi</h4><p>Accueil des apprenants, encadrement local et formation sur place.</p></div></div>
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>France</h4><p>Contenus pédagogiques et formateurs.</p></div></div>
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Tunisie</h4><p>Contenus pédagogiques et formateurs.</p></div></div>
-          <div class="col-lg-3 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Chine</h4><p>Approvisionnement en matériel pour le fablab.</p></div></div>
-          -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Burundi</h4><p>Formation et fablab.</p></div></div>
-          -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Burundi</h4><p>Formation et accueil au fablab.</p></div></div>
-          -->
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Ancrage local</h4><p>Formation et accueil au fablab, à Bujumbura.</p></div></div>
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>France &amp; Tunisie</h4><p>Partenaires techniques et formation.</p></div></div>
-          -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>France et Tunisie</h4><p>Expertise technique et enseignement.</p></div></div>
-          -->
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-mortarboard"></i><h4>Expertise technique</h4><p>Ingénieurs et formateurs issus de l'industrie et de l'enseignement supérieur.</p></div></div>
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Chine</h4><p>Production.</p></div></div>
-          -->
-          <!-- Gadus NIYONZIMA - ancien texte conserve :
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-geo-alt"></i><h4>Chine</h4><p>Fabrication des équipements.</p></div></div>
-          -->
-          <div class="col-lg-4 col-md-6"><div class="cf-card text-center"><i class="bi bi-gear"></i><h4>Partenaires industriels</h4><p>Conception et fabrication des équipements.</p></div></div>
-          <!-- Fin modif Gadus NIYONZIMA -->
-        </div>
-        <!-- Gadus NIYONZIMA - ancien texte conserve :
-        <p class="text-center mt-4">Vous êtes une entreprise, une école ou un formateur et vous souhaitez participer ?
-          <a href="contact.html">Contactez-nous</a>.</p>
-        -->
-        <p class="text-center mt-4">Entreprises, établissements, formateurs : vous souhaitez devenir partenaire ?
-          <a href="contact.html">Contactez-nous</a>.</p>
-      </div>
-    </section>
-
-    <!-- ======= Pré-inscription ======= -->
     <section id="inscription" class="cf-cta">
       <div class="container" data-aos="zoom-in">
         <!-- Gadus NIYONZIMA - ancien texte conserve :
@@ -672,8 +336,10 @@
           <div class="col-lg-3 col-md-6 footer-links">
             <h4>Centre de formation</h4>
             <ul>
-              <li><a href="centre-formation.html#filieres">Les six filières</a></li>
-              <li><a href="centre-formation.html#fablab">Le fablab</a></li>
+              <!-- Gadus NIYONZIMA - Lot M, ancien lien : <li><a href="centre-formation.html#filieres">Les six filières</a></li> -->
+              <li><a href="cf-filieres.html">Les six filières</a></li>
+              <!-- Gadus NIYONZIMA - Lot M, ancien lien : <li><a href="centre-formation.html#fablab">Le fablab</a></li> -->
+              <li><a href="cf-parcours.html#fablab">Le fablab</a></li>
               <li><a href="centre-formation.html#inscription">Pré-inscription</a></li>
               <!-- Gadus NIYONZIMA : ancien lien https://polytechfablab.moodlecloud.com (essai terminé nov. 2026), remplacé par Gnomio -->
               <!-- Gadus NIYONZIMA - lien etudiant.initelematique.bi : ancien lien https://polytechfablab.gnomio.com, remplace par l adresse pro (nov. 2026) -->
