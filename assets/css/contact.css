@@ -1,0 +1,32 @@
+/* Gadus NIYONZIMA - Lot U : design de la page Contact (charte INITELEMATIQUE) */
+.ct-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 26px; border-radius: 50px; background: #2a6ad0; color: #fff; font-weight: 600; margin: 4px 6px 4px 0; border: 2px solid #2a6ad0; transition: .2s; }
+.ct-btn:hover { background: #fff; color: #142a5b; border-color: #fff; }
+.ct-ghost { background: transparent; border-color: #fff; }
+.ct-ariane { font-size: 14px; color: #c9d8f3 !important; margin-bottom: 10px !important; }
+.ct-ariane a { color: #fff; }
+.ct-ariane i { font-size: 11px; margin: 0 4px; }
+.ct-page h1, .ct-page h3, .ct-page h4 { font-family: "Poppins", sans-serif; }
+.ct-a { background: #eef3fb; }
+.ct-a .ct-hero { padding: 130px 0 120px; color: #fff; background: radial-gradient(circle at 85% 20%, rgba(42,106,208,.55), transparent 45%), radial-gradient(circle at 10% 90%, rgba(42,106,208,.35), transparent 40%), linear-gradient(120deg, #0f2350, #142a5b 55%, #1d4fa3); }
+.ct-a .ct-hero h1 { color: #fff; font-weight: 800; font-size: 44px; }
+.ct-a .ct-hero p { color: #dce6f7; font-size: 18px; max-width: 640px; margin: 0 auto; }
+.ct-a .ct-ariane { text-align: center; }
+.ct-a .ct-coord { margin-top: -70px; position: relative; z-index: 2; }
+.ct-a .ct-carte { display: block; height: 100%; text-align: center; background: #fff; border-radius: 18px; padding: 32px 24px; box-shadow: 0 14px 34px rgba(20,42,91,.14); color: #142a5b; transition: transform .2s; }
+.ct-a a.ct-carte:hover { transform: translateY(-4px); color: #142a5b; }
+.ct-a .ct-ico { display: inline-flex; width: 60px; height: 60px; border-radius: 50%; align-items: center; justify-content: center; background: linear-gradient(135deg, #142a5b, #2a6ad0); color: #fff; font-size: 26px; margin-bottom: 14px; }
+.ct-a .ct-carte h4 { font-weight: 700; font-size: 19px; color: #142a5b; }
+.ct-a .ct-carte p { color: #4a5a78; margin-bottom: 8px; word-break: break-word; }
+.ct-a .ct-lien { color: #2a6ad0; font-weight: 600; font-size: 14px; }
+.ct-a .ct-note { color: #7a8aa8; font-size: 14px; }
+.ct-a .ct-bande { margin: 44px 0 0; background: #142a5b; color: #fff; padding: 34px 0; }
+.ct-a .ct-bande h3 { color: #fff; font-size: 22px; margin: 0; }
+.ct-a .ct-bande h3 i { color: #6fa1ef; margin-right: 8px; }
+.ct-a .ct-bande span { display: block; color: #c9d8f3; font-size: 14px; }
+.ct-a .ct-bande b { font-size: 20px; }
+.ct-a .ct-fin { padding: 60px 0 80px; }
+.ct-a .ct-fin h3 { color: #142a5b; font-weight: 700; }
+.ct-a .ct-fin p { color: #4a5a78; margin-bottom: 22px; }
+.ct-a .ct-contour { background: transparent; color: #2a6ad0; }
+.ct-a .ct-contour:hover, .ct-a .ct-fin .ct-btn:hover { background: #142a5b; color: #fff; border-color: #142a5b; }
+@media (max-width: 767px) { .ct-a .ct-hero h1 { font-size: 32px; } }
