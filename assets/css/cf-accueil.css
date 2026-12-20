@@ -1,0 +1,64 @@
+/* Gadus NIYONZIMA - Lot V : page d'accueil du centre de formation */
+.gv-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 28px; border-radius: 50px; background: #2a6ad0; color: #fff; font-weight: 600; margin: 4px 6px 4px 0; border: 2px solid #2a6ad0; transition: .2s; }
+.gv-btn:hover { background: #142a5b; border-color: #142a5b; color: #fff; }
+.gv-ghost { background: transparent; border-color: #fff; }
+.gv-ghost:hover { background: #fff; color: #142a5b; border-color: #fff; }
+.gv-contour { background: transparent; color: #2a6ad0; }
+.gv-hero h1 { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 46px; }
+.gv-sec { padding: 72px 0; }
+.gv-alt { background: #eef3fb; }
+.gv-sec h2 { font-family: "Poppins", sans-serif; font-weight: 800; color: #142a5b; font-size: 32px; }
+.gv-sous { color: #5a6a88; margin-bottom: 30px; }
+.gv-lead { color: #4a5a78; font-size: 17px; margin: 0; }
+.gv-sur2 { display: inline-block; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: #2a6ad0; font-weight: 700; margin-bottom: 8px; }
+.gv-format h4 { font-family: "Poppins", sans-serif; font-weight: 700; color: #142a5b; font-size: 20px; margin: 10px 0 6px; }
+.gv-duree { display: inline-block; background: #e6eefb; color: #1d4fa3; font-weight: 700; border-radius: 30px; padding: 4px 14px; margin-bottom: 12px; font-size: 14px; }
+.gv-format ul { padding-left: 18px; margin: 0; color: #4a5a78; }
+@media (max-width: 767px) { .gv-hero h1 { font-size: 32px; } .gv-sec h2 { font-size: 26px; } }
+/* Melange A + C */
+.gv-hero { padding: 130px 0 70px; background: #fff; }
+.gv-hero h1 { color: #142a5b; font-size: 52px; line-height: 1.1; }
+.gv-hero p { color: #4a5a78; font-size: 18px; margin: 18px 0 22px; max-width: 520px; }
+.gv-hero p b { color: #142a5b; }
+.gv-publics { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.gv-publics span { background: #eef3fb; color: #142a5b; border-radius: 30px; padding: 7px 14px; font-size: 14px; font-weight: 600; }
+.gv-publics i { color: #2a6ad0; margin-right: 6px; }
+.gv-collage { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 200px 200px; gap: 12px; }
+.gv-collage img { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; }
+.gv-collage img:first-child { border-radius: 60px 16px 16px 16px; }
+.gv-collage img:last-child { border-radius: 16px 16px 60px 16px; }
+.gv-nuit { background: #142a5b; }
+.gv-grand { font-family: "Poppins", sans-serif; font-size: 26px; line-height: 1.45; color: #fff; font-weight: 500; max-width: 980px; }
+.gv-chiffres { margin: 34px 0 0; border-top: 1px solid rgba(255,255,255,.2); border-bottom: 1px solid rgba(255,255,255,.2); }
+.gv-chiffres .col-6 { padding: 22px 18px; border-right: 1px solid rgba(255,255,255,.12); }
+.gv-chiffres .col-6:last-child { border-right: 0; }
+.gv-chiffres b { display: block; font-family: "Poppins", sans-serif; font-size: 38px; font-weight: 800; color: #6fa1ef; line-height: 1.1; }
+.gv-chiffres span { color: #c9d8f3; font-size: 14px; }
+.gv-app i { font-size: 26px; color: #6fa1ef; }
+.gv-app h4 { font-family: "Poppins", sans-serif; color: #fff; font-weight: 700; font-size: 19px; margin: 10px 0 6px; }
+.gv-app p { color: #c9d8f3; font-size: 15px; }
+.gv-fil { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid #e3eaf6; border-radius: 6px; overflow: hidden; color: #142a5b; transition: box-shadow .2s, transform .2s; }
+.gv-fil:hover { box-shadow: 0 16px 36px rgba(20,42,91,.16); transform: translateY(-3px); color: #142a5b; }
+.gv-fil img { width: 100%; height: 150px; object-fit: cover; }
+.gv-fil div { padding: 20px 22px 22px; border-top: 4px solid #2a6ad0; flex: 1; }
+.gv-tag { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #2a6ad0; font-weight: 700; }
+.gv-fil h4 { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 19px; margin: 6px 0; }
+.gv-fil p { color: #5a6a88; font-size: 15px; margin-bottom: 8px; }
+.gv-fil b { color: #2a6ad0; font-size: 14px; }
+.gv-fmt { display: flex; gap: 14px; align-items: center; background: #fff; border-radius: 12px; padding: 18px 20px; height: 100%; }
+.gv-fmt > i { font-size: 26px; color: #2a6ad0; }
+.gv-fmt h4 { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 18px; color: #142a5b; margin: 0 0 2px; }
+.gv-fmt span { color: #5a6a88; font-size: 14px; }
+.gv-format { background: #fff; border-radius: 16px; padding: 28px; height: 100%; border-left: 4px solid #2a6ad0; }
+.gv-format > i { font-size: 26px; color: #2a6ad0; }
+.gv-frise { display: flex; margin: 30px 0 26px; }
+.gv-etape { flex: 1; position: relative; padding-right: 14px; }
+.gv-etape::before { content: ""; position: absolute; top: 21px; left: 44px; right: 0; height: 2px; background: #cfdcf3; }
+.gv-etape:last-child::before { display: none; }
+.gv-etape span { position: relative; display: inline-flex; width: 44px; height: 44px; border-radius: 50%; background: #142a5b; color: #fff; font-weight: 800; align-items: center; justify-content: center; }
+.gv-etape h5 { font-family: "Poppins", sans-serif; font-weight: 700; color: #142a5b; margin: 14px 0 4px; font-size: 17px; }
+.gv-etape p { color: #5a6a88; font-size: 14px; }
+.gv-duo { display: flex; gap: 16px; flex-wrap: wrap; }
+.gv-duo a { flex: 1 1 300px; background: #142a5b; color: #fff; padding: 22px 26px; border-radius: 6px; font-weight: 700; font-family: "Poppins", sans-serif; display: flex; justify-content: space-between; }
+.gv-duo a:hover { background: #2a6ad0; color: #fff; }
+@media (max-width: 991px) { .gv-hero h1 { font-size: 36px; } .gv-grand { font-size: 20px; } .gv-frise { flex-direction: column; gap: 16px; } .gv-etape::before { display: none; } .gv-collage { grid-template-rows: 150px 150px; } .gv-chiffres .col-6:nth-child(2) { border-right: 0; } }
